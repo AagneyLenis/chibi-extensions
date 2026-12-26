@@ -1,0 +1,22 @@
+id = "gamer-hype"
+name = "Gamer Hype"
+author = "Vasitos & AagneyJLenis"
+version = "1.0.0"
+description = "Reacciones y porras automáticas cuando abres un juego a pantalla completa."
+min_app_version = "3.15.0"
+capabilities = ["bubbles", "poses", "particles"]
+activation_events = ["on_activity:gaming"]
+
+[[rules]]
+on = "on_activity:gaming"
+cooldown_secs = 1200.0
+pose = "happy"
+pose_secs = 3.2
+phrases = [
+    "¡GL HF! A ganar esa partida.",
+    "¡Modo raid activado! Nada de tilt.",
+    "¡Vamos por esa victoria!"
+]
+bubble_secs = 4.5
+particles = "sparkle"
+particle_count = 5

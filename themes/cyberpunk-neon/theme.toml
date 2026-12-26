@@ -1,0 +1,26 @@
+id = "cyberpunk-neon"
+name = "Cyberpunk Neon"
+author = "Vasitos"
+version = "1.0.0"
+description = "Estética synthwave oscura con acentos cian/magenta y chispas neón."
+
+[theme]
+name = "Cyberpunk Neon"
+is_dark = true
+motif = "sparkles"
+animated_background = true
+icon_style = "default"
+corner_radius = 8
+particle_colors = ["#00F5D4", "#FF2E97", "#9B5DE5", "#FEE440"]
+bg = "#0D0B1A"
+surface = "#16122B"
+hover = "#231D42"
+border = "#3B2E66"
+text = "#F2F5FF"
+text_muted = "#A4A9D6"
+accent = "#00E5C8"
+accent_hover = "#FF3B9A"
+accent_text = "#0B0A14"
+bubble_bg = "#15112A"
+bubble_border = "#00E5C8"
+bubble_text = "#F2F5FF"

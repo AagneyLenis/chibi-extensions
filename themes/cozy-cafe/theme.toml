@@ -1,0 +1,26 @@
+id = "cozy-cafe"
+name = "Cozy Café"
+author = "Vasitos"
+version = "1.0.0"
+description = "Paleta cálida de cafetería con crema latte, caramelo y hojas suaves."
+
+[theme]
+name = "Cozy Café"
+is_dark = false
+motif = "leaves"
+animated_background = true
+icon_style = "default"
+corner_radius = 14
+particle_colors = ["#D99B66", "#C67B5C", "#E8C39E", "#A8B88A"]
+bg = "#FAF3EB"
+surface = "#F2E5D5"
+hover = "#E8D5BF"
+border = "#D4BC9F"
+text = "#3D291D"
+text_muted = "#7E6250"
+accent = "#B86B43"
+accent_hover = "#CC7C52"
+accent_text = "#FFFDF9"
+bubble_bg = "#FFF9F2"
+bubble_border = "#B86B43"
+bubble_text = "#3D291D"

@@ -1,0 +1,35 @@
+id = "dev-cheerleader"
+name = "Dev Cheerleader"
+author = "Vasitos & AagneyJLenis"
+version = "1.0.0"
+description = "Tu chibi te anima al programar o estudiar y celebra cada vez que terminas un bloque Pomodoro."
+min_app_version = "3.15.0"
+capabilities = ["bubbles", "poses", "particles"]
+activation_events = ["on_activity:studying", "on_pomodoro_finish"]
+
+[[rules]]
+on = "on_activity:studying"
+cooldown_secs = 900.0
+pose = "wave"
+pose_secs = 3.0
+phrases = [
+    "¡Modo código activado! Que compile a la primera.",
+    "¡Tú puedes con ese bug! Aquí te hago barra.",
+    "Enfoque total. Paso a paso sale limpio."
+]
+bubble_secs = 4.5
+particles = "sparkle"
+particle_count = 4
+
+[[rules]]
+on = "on_pomodoro_finish"
+cooldown_secs = 30.0
+pose = "dance"
+pose_secs = 4.5
+phrases = [
+    "¡Bloque completado! Te ganaste un buen descanso.",
+    "¡GG! Excelente sesión de enfoque."
+]
+bubble_secs = 5.0
+particles = "heart"
+particle_count = 6

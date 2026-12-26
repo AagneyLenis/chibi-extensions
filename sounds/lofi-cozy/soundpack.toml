@@ -1,0 +1,47 @@
+id = "lofi-cozy"
+name = "Lo-Fi Cozy"
+author = "Vasitos"
+version = "1.0.0"
+description = "Acordes suaves de piano eléctrico estilo lo-fi para estudiar sin sobresaltos."
+
+[[timer_notes]]
+start_s = 0.0
+dur_s = 0.9
+freq_hz = 261.63
+gain = 0.35
+wave = "warm_pad"
+
+[[timer_notes]]
+start_s = 0.1
+dur_s = 0.9
+freq_hz = 329.63
+gain = 0.32
+wave = "warm_pad"
+
+[[timer_notes]]
+start_s = 0.2
+dur_s = 0.95
+freq_hz = 392.0
+gain = 0.32
+wave = "warm_pad"
+
+[[timer_notes]]
+start_s = 0.3
+dur_s = 1.05
+freq_hz = 493.88
+gain = 0.34
+wave = "warm_pad"
+
+[[ping_notes]]
+start_s = 0.0
+dur_s = 0.32
+freq_hz = 392.0
+gain = 0.38
+wave = "warm_pad"
+
+[[ping_notes]]
+start_s = 0.1
+dur_s = 0.42
+freq_hz = 493.88
+gain = 0.36
+wave = "warm_pad"

@@ -1,0 +1,60 @@
+name: Publish Extensions Catalog
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+    inputs:
+      release_tag:
+        description: "Optional versioned snapshot tag (e.g. v1.0.0) in addition to rolling catalog"
+        required: false
+        default: ""
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-catalog
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    name: Validate, Package & Publish Catalog
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build & validate all extensions
+        env:
+          REPO: ${{ github.repository }}
+          CATALOG_TAG: catalog
+        run: python3 scripts/build_catalog.py --validate
+
+      - name: Upsert rolling catalog release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          if ! gh release view catalog >/dev/null 2>&1; then
+            gh release create catalog \
+              --title "Chibi Extensions — Rolling Catalog" \
+              --notes "Official rolling catalog for Chibi Companion (https://github.com/Vasitos/chibi-companion). Automatically updated on push to main with zero Rust builds." \
+              dist/*
+          else
+            gh release upload catalog dist/* --clobber
+          fi
+
+      - name: Optional versioned snapshot release
+        if: ${{ github.event.inputs.release_tag != '' }}
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SNAP_TAG: ${{ github.event.inputs.release_tag }}
+        run: |
+          set -euo pipefail
+          gh release create "${SNAP_TAG}" \
+            --title "Chibi Extensions ${SNAP_TAG}" \
+            --notes "Official extensions snapshot for Chibi Companion." \
+            dist/*
