@@ -1,0 +1,20 @@
+id = "toy-party"
+name = "Toy Party"
+author = "Vasitos & AagneyJLenis"
+version = "1.0.0"
+description = "Lanza una pelotita o galleta sorpresa cada cierto tiempo para jugar con tu chibi."
+min_app_version = "3.15.0"
+capabilities = ["bubbles", "particles", "toys"]
+activation_events = ["on_interval:45"]
+
+[[rules]]
+on = "on_interval:45"
+cooldown_secs = 1800.0
+phrases = [
+    "¡Hora de jugar! ¡Ahí va la pelotita!",
+    "¡Pausa divertida! Atrapemos la pelota."
+]
+bubble_secs = 4.0
+particles = "sparkle"
+particle_count = 4
+spawn_toy = "ball"

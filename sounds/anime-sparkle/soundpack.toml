@@ -1,0 +1,54 @@
+id = "anime-sparkle"
+name = "Anime Sparkle"
+author = "Vasitos & AagneyJLenis"
+version = "1.0.0"
+description = "Arpegio cristalino y alegre inspirado en notificaciones de anime."
+
+[[timer_notes]]
+start_s = 0.0
+dur_s = 0.42
+freq_hz = 659.25
+gain = 0.42
+wave = "crystal"
+
+[[timer_notes]]
+start_s = 0.08
+dur_s = 0.45
+freq_hz = 880.0
+gain = 0.44
+wave = "crystal"
+
+[[timer_notes]]
+start_s = 0.16
+dur_s = 0.50
+freq_hz = 1108.73
+gain = 0.46
+wave = "crystal"
+
+[[timer_notes]]
+start_s = 0.24
+dur_s = 0.60
+freq_hz = 1318.51
+gain = 0.48
+wave = "crystal"
+
+[[timer_notes]]
+start_s = 0.34
+dur_s = 0.80
+freq_hz = 1760.0
+gain = 0.40
+wave = "crystal"
+
+[[ping_notes]]
+start_s = 0.0
+dur_s = 0.24
+freq_hz = 880.0
+gain = 0.42
+wave = "crystal"
+
+[[ping_notes]]
+start_s = 0.08
+dur_s = 0.36
+freq_hz = 1318.51
+gain = 0.44
+wave = "crystal"

@@ -1,0 +1,26 @@
+id = "sakura-cream"
+name = "Sakura Cream"
+author = "Vasitos & AagneyJLenis"
+version = "1.0.0"
+description = "Tema claro pastel crema y rosa sakura con pétalos flotantes e iconos florales."
+
+[theme]
+name = "Sakura Cream"
+is_dark = false
+motif = "petals"
+animated_background = true
+icon_style = "floral"
+corner_radius = 16
+particle_colors = ["#F9A8D4", "#F472B6", "#FBCFE8", "#FDE68A"]
+bg = "#FFF6F9"
+surface = "#FFEAF1"
+hover = "#FFD9E7"
+border = "#F3BCD0"
+text = "#4A1F33"
+text_muted = "#995C78"
+accent = "#E0528B"
+accent_hover = "#F06B9E"
+accent_text = "#FFFFFF"
+bubble_bg = "#FFF9FB"
+bubble_border = "#E0528B"
+bubble_text = "#4A1F33"

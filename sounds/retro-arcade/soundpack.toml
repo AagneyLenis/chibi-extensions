@@ -1,0 +1,61 @@
+id = "retro-arcade"
+name = "Retro Arcade 8-bit"
+author = "Vasitos & AagneyJLenis"
+version = "1.0.0"
+description = "Fanfarria estilo consola clásica de 8 bits para victorias y pomodoros."
+
+[[timer_notes]]
+start_s = 0.0
+dur_s = 0.10
+freq_hz = 523.25
+gain = 0.34
+wave = "soft_square"
+
+[[timer_notes]]
+start_s = 0.10
+dur_s = 0.10
+freq_hz = 659.25
+gain = 0.34
+wave = "soft_square"
+
+[[timer_notes]]
+start_s = 0.20
+dur_s = 0.10
+freq_hz = 783.99
+gain = 0.34
+wave = "soft_square"
+
+[[timer_notes]]
+start_s = 0.30
+dur_s = 0.12
+freq_hz = 1046.50
+gain = 0.36
+wave = "soft_square"
+
+[[timer_notes]]
+start_s = 0.44
+dur_s = 0.10
+freq_hz = 783.99
+gain = 0.32
+wave = "soft_square"
+
+[[timer_notes]]
+start_s = 0.55
+dur_s = 0.38
+freq_hz = 1046.50
+gain = 0.40
+wave = "soft_square"
+
+[[ping_notes]]
+start_s = 0.0
+dur_s = 0.08
+freq_hz = 987.77
+gain = 0.34
+wave = "soft_square"
+
+[[ping_notes]]
+start_s = 0.08
+dur_s = 0.22
+freq_hz = 1318.51
+gain = 0.36
+wave = "soft_square"

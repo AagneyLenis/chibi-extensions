@@ -1,0 +1,30 @@
+id = "music-vibes"
+name = "Music & Series Vibes"
+author = "Vasitos & AagneyJLenis"
+version = "1.0.0"
+description = "Reacciona con partículas musicales y comentarios relajados cuando escuchas música o ves series."
+min_app_version = "3.15.0"
+capabilities = ["bubbles", "particles"]
+activation_events = ["on_activity:music", "on_activity:watching"]
+
+[[rules]]
+on = "on_activity:music"
+cooldown_secs = 1200.0
+phrases = [
+    "¡Temazo! Buena playlist.",
+    "Ritmito suave para seguir en flow."
+]
+bubble_secs = 3.8
+particles = "music_note"
+particle_count = 5
+
+[[rules]]
+on = "on_activity:watching"
+cooldown_secs = 1500.0
+phrases = [
+    "¡Palomitas listas! A disfrutar el episodio.",
+    "Silencio en la sala, empieza lo bueno."
+]
+bubble_secs = 4.0
+particles = "sparkle"
+particle_count = 4

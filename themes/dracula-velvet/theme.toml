@@ -1,0 +1,26 @@
+id = "dracula-velvet"
+name = "Dracula Velvet"
+author = "Vasitos & AagneyJLenis"
+version = "1.0.0"
+description = "Clásico oscuro púrpura aterciopelado con acentos lavanda y fucsia."
+
+[theme]
+name = "Dracula Velvet"
+is_dark = true
+motif = "sparkles"
+animated_background = true
+icon_style = "default"
+corner_radius = 11
+particle_colors = ["#BD93F9", "#FF79C6", "#8BE9FD", "#50FA7B"]
+bg = "#1E1F29"
+surface = "#282A36"
+hover = "#343746"
+border = "#4A4E69"
+text = "#F8F8F2"
+text_muted = "#B6B9D0"
+accent = "#BD93F9"
+accent_hover = "#FF79C6"
+accent_text = "#1A1B24"
+bubble_bg = "#262835"
+bubble_border = "#BD93F9"
+bubble_text = "#F8F8F2"

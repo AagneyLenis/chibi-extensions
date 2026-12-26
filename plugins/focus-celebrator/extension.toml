@@ -1,0 +1,23 @@
+id = "focus-celebrator"
+name = "Focus Celebrator"
+author = "Vasitos & AagneyJLenis"
+version = "1.0.0"
+description = "Celebra con baile, corazones y una galleta premio cada vez que completas un Pomodoro."
+min_app_version = "3.15.0"
+capabilities = ["bubbles", "poses", "particles", "sounds", "toys"]
+activation_events = ["on_pomodoro_finish"]
+
+[[rules]]
+on = "on_pomodoro_finish"
+cooldown_secs = 30.0
+pose = "dance"
+pose_secs = 4.5
+phrases = [
+    "¡Misión cumplida! Galleta de recompensa desbloqueada.",
+    "¡Crack! Otro bloque completado con éxito."
+]
+bubble_secs = 5.0
+particles = "heart"
+particle_count = 6
+play_sound = true
+spawn_toy = "cookie"

@@ -1,0 +1,26 @@
+id = "retro-terminal"
+name = "Retro Terminal"
+author = "Vasitos & AagneyJLenis"
+version = "1.0.0"
+description = "Estética de terminal CRT oscura en ámbar fosforescente con bordes nítidos."
+
+[theme]
+name = "Retro Terminal"
+is_dark = true
+motif = "sparkles"
+animated_background = false
+icon_style = "default"
+corner_radius = 6
+particle_colors = ["#F59E0B", "#FBBF24", "#34D399"]
+bg = "#100E0A"
+surface = "#1A1610"
+hover = "#262016"
+border = "#4A3C24"
+text = "#FEF3C7"
+text_muted = "#C4A76C"
+accent = "#F59E0B"
+accent_hover = "#FBBF24"
+accent_text = "#120E08"
+bubble_bg = "#18140E"
+bubble_border = "#F59E0B"
+bubble_text = "#FEF3C7"

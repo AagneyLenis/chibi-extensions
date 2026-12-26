@@ -1,0 +1,47 @@
+id = "music-box"
+name = "Music Box"
+author = "Vasitos & AagneyJLenis"
+version = "1.0.0"
+description = "Melodía delicada de cajita de música para descansos y recordatorios suaves."
+
+[[timer_notes]]
+start_s = 0.0
+dur_s = 0.55
+freq_hz = 783.99
+gain = 0.42
+wave = "crystal"
+
+[[timer_notes]]
+start_s = 0.14
+dur_s = 0.55
+freq_hz = 987.77
+gain = 0.42
+wave = "crystal"
+
+[[timer_notes]]
+start_s = 0.28
+dur_s = 0.65
+freq_hz = 1174.66
+gain = 0.44
+wave = "crystal"
+
+[[timer_notes]]
+start_s = 0.44
+dur_s = 0.85
+freq_hz = 1567.98
+gain = 0.40
+wave = "bell"
+
+[[ping_notes]]
+start_s = 0.0
+dur_s = 0.30
+freq_hz = 1174.66
+gain = 0.40
+wave = "crystal"
+
+[[ping_notes]]
+start_s = 0.12
+dur_s = 0.42
+freq_hz = 1567.98
+gain = 0.38
+wave = "crystal"

@@ -1,0 +1,26 @@
+id = "midnight-starlight"
+name = "Midnight Starlight"
+author = "Vasitos & AagneyJLenis"
+version = "1.0.0"
+description = "Noche estrellada en índigo profundo con destellos dorados."
+
+[theme]
+name = "Midnight Starlight"
+is_dark = true
+motif = "stars"
+animated_background = true
+icon_style = "default"
+corner_radius = 12
+particle_colors = ["#FDE68A", "#93C5FD", "#C4B5FD", "#F9A8D4"]
+bg = "#0F1326"
+surface = "#181F3D"
+hover = "#242E57"
+border = "#3A487A"
+text = "#F1F5FF"
+text_muted = "#A6B4DB"
+accent = "#F5C451"
+accent_hover = "#FCD77A"
+accent_text = "#101428"
+bubble_bg = "#161D38"
+bubble_border = "#F5C451"
+bubble_text = "#F1F5FF"

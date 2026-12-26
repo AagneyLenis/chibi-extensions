@@ -1,0 +1,40 @@
+id = "sci-fi-hud"
+name = "Sci-Fi HUD"
+author = "Vasitos & AagneyJLenis"
+version = "1.0.0"
+description = "Pings limpios de interfaz futurista para sesiones gaming o de código."
+
+[[timer_notes]]
+start_s = 0.0
+dur_s = 0.16
+freq_hz = 440.0
+gain = 0.42
+wave = "crystal"
+
+[[timer_notes]]
+start_s = 0.14
+dur_s = 0.18
+freq_hz = 660.0
+gain = 0.44
+wave = "crystal"
+
+[[timer_notes]]
+start_s = 0.28
+dur_s = 0.48
+freq_hz = 880.0
+gain = 0.46
+wave = "bell"
+
+[[ping_notes]]
+start_s = 0.0
+dur_s = 0.14
+freq_hz = 740.0
+gain = 0.40
+wave = "crystal"
+
+[[ping_notes]]
+start_s = 0.09
+dur_s = 0.22
+freq_hz = 1110.0
+gain = 0.38
+wave = "crystal"

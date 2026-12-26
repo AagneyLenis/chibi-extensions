@@ -1,0 +1,26 @@
+id = "winter-frost"
+name = "Winter Frost"
+author = "Vasitos & AagneyJLenis"
+version = "1.0.0"
+description = "Hielo nórdico con azules cristalinos y destellos invernales."
+
+[theme]
+name = "Winter Frost"
+is_dark = true
+motif = "sparkles"
+animated_background = true
+icon_style = "default"
+corner_radius = 14
+particle_colors = ["#E0F2FE", "#7DD3FC", "#BAE6FD", "#C7D2FE"]
+bg = "#0E1A26"
+surface = "#152638"
+hover = "#1F3750"
+border = "#335575"
+text = "#F0F8FF"
+text_muted = "#9EC2DE"
+accent = "#60C8F5"
+accent_hover = "#8CD9FA"
+accent_text = "#0B1622"
+bubble_bg = "#142436"
+bubble_border = "#60C8F5"
+bubble_text = "#F0F8FF"

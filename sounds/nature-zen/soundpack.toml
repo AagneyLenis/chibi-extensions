@@ -1,0 +1,33 @@
+id = "nature-zen"
+name = "Nature Zen"
+author = "Vasitos & AagneyJLenis"
+version = "1.0.0"
+description = "Cuencos armónicos profundos y relajantes para pausas conscientes."
+
+[[timer_notes]]
+start_s = 0.0
+dur_s = 1.40
+freq_hz = 349.23
+gain = 0.55
+wave = "zen"
+
+[[timer_notes]]
+start_s = 0.05
+dur_s = 1.35
+freq_hz = 523.25
+gain = 0.35
+wave = "zen"
+
+[[timer_notes]]
+start_s = 0.45
+dur_s = 1.25
+freq_hz = 698.46
+gain = 0.32
+wave = "zen"
+
+[[ping_notes]]
+start_s = 0.0
+dur_s = 0.70
+freq_hz = 523.25
+gain = 0.45
+wave = "zen"

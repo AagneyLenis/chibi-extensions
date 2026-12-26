@@ -1,0 +1,23 @@
+id = "hydration-buddy"
+name = "Hydration Buddy"
+author = "Vasitos & AagneyJLenis"
+version = "1.0.0"
+description = "Compañero divertido de hidratación y postura con frases frescas cada 40 minutos."
+min_app_version = "3.15.0"
+capabilities = ["bubbles", "poses", "particles", "sounds"]
+activation_events = ["on_interval:40"]
+
+[[rules]]
+on = "on_interval:40"
+cooldown_secs = 1800.0
+pose = "drinking"
+pose_secs = 7.0
+phrases = [
+    "¡Glug glug! Un sorbito de agua te recarga.",
+    "Check de postura y un vaso de agua. ¡Tú puedes!",
+    "¡No olvides hidratarte! Tu cerebro te lo agradece."
+]
+bubble_secs = 5.5
+particles = "sparkle"
+particle_count = 4
+play_sound = true

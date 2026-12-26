@@ -1,0 +1,26 @@
+id = "matcha-garden"
+name = "Matcha Garden"
+author = "Vasitos & AagneyJLenis"
+version = "1.0.0"
+description = "Verde té matcha zen con hojas suaves flotantes para largas sesiones de enfoque."
+
+[theme]
+name = "Matcha Garden"
+is_dark = true
+motif = "leaves"
+animated_background = true
+icon_style = "default"
+corner_radius = 13
+particle_colors = ["#6EE7B7", "#34D399", "#A7F3D0", "#D9F99D"]
+bg = "#101B18"
+surface = "#172723"
+hover = "#203630"
+border = "#33544B"
+text = "#EBF9F4"
+text_muted = "#9BC4B7"
+accent = "#34D399"
+accent_hover = "#6EE7B7"
+accent_text = "#0D1A16"
+bubble_bg = "#152420"
+bubble_border = "#34D399"
+bubble_text = "#EBF9F4"
