@@ -88,15 +88,18 @@ particle_count = 6
 
 ### Available Capabilities
 - `bubbles` — display speech bubbles (`phrases`)
-- `poses` — trigger companion poses (`pose`)
+- `poses` — trigger companion poses (`pose`: `wave`, `happy`, `jump`, `wink`, `dance`, `drinking`, `snack`, `relax`, `surprised`, `shy`, `pout`, and since 3.18.0 `curious`)
 - `particles` — spawn particle bursts (`heart`, `sparkle`, `music_note`)
 - `sounds` — play a gentle notification chime (`play_sound = true`)
-- `toys` — toss interactive desktop toys (`ball`, `cookie`)
-- `menu` — declare menu command contributions
+- `toys` — toss interactive desktop toys (`ball`, `cookie`, and since 3.18.0 `yarn`, `watering_can`)
+- `menu` — add entries to the chibi's right-click menu, under Plugins (3.18.0+), with `[[contributes.commands]]` (`id`, `label`); each runs the rules with `on = "on_command:<id>"`
 
 ### Available Activation Events
-- `on_startup`
+- `on_startup` (3.18.0+) — once per app launch, after the intro
 - `on_activity:gaming` | `on_activity:studying` | `on_activity:music` | `on_activity:watching` | `on_activity:chatting`
 - `on_pomodoro_finish`
 - `on_interval:<minutes>` (e.g. `on_interval:30`)
-- `on_command:<command_id>`
+- `on_time:<HH:MM-HH:MM>` (3.18.0+) — once per window, in the user's local time; may cross midnight (e.g. `on_time:23:30-04:00`)
+- `on_date:<MM-DD>` (3.18.0+) — once that day, every year (e.g. `on_date:12-25`)
+- `on_birthday` (3.18.0+) — once on the birthday the user set in Chibi Studio under Extensions > Modules (never fires if unset)
+- `on_command:<command_id>` (3.18.0+) — the user picked that menu entry

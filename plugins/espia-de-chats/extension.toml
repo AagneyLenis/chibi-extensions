@@ -1,0 +1,23 @@
+id = "espia-de-chats"
+name = "Espía de Chats"
+author = "Vasitos & AagneyJLenis"
+version = "1.0.0"
+description = "Tu chibi se pone chismosa cuando abres WhatsApp, Discord o Telegram. Es solo un juego: este plugin NO lee tus mensajes ni contactos, NO guarda nada y NO sube nada a ningún lado. Solo recibe el aviso de que hay una app de chat abierta, y todo pasa en tu PC."
+min_app_version = "3.15.0"
+capabilities = ["bubbles", "particles"]
+activation_events = ["on_activity:chatting"]
+
+[[rules]]
+on = "on_activity:chatting"
+cooldown_secs = 900.0
+phrases = [
+    "¿Con quién hablas? Tranqui, no puedo leer nada, ¡pero me muero de curiosidad!",
+    "Modo espía activado… Mentira, no veo tus mensajes ni subo nada a ningún lado.",
+    "¡Chisme, chisme! Cuéntamelo tú, porque yo no leo tus chats.",
+    "Solo sé que abriste un chat. Lo que escribas es secreto tuyo.",
+    "¿Es alguien especial? No lo sé, ¡y no lo voy a saber si no me cuentas!",
+    "Tus mensajes no salen de aquí por mi culpa. ¡Espía, pero con honor!"
+]
+bubble_secs = 6.5
+particles = "sparkle"
+particle_count = 4

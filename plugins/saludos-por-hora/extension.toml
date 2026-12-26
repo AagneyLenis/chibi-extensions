@@ -1,0 +1,132 @@
+id = "saludos-por-hora"
+name = "Saludos por Hora"
+author = "Vasitos & AagneyJLenis"
+version = "1.0.0"
+description = "Tu chibi te saluda según la hora de tu PC (mañana, tarde y noche), te manda a dormir de madrugada y celebra fechas especiales como Navidad, Año Nuevo y tu cumpleaños (ponlo en Chibi Studio, en Extensiones, Módulos)."
+min_app_version = "3.18.0"
+capabilities = ["bubbles", "poses", "particles"]
+activation_events = [
+    "on_time:06:00-11:59",
+    "on_time:12:00-18:59",
+    "on_time:19:00-23:29",
+    "on_time:01:00-04:59",
+    "on_date:01-01",
+    "on_date:02-14",
+    "on_date:10-31",
+    "on_date:12-24",
+    "on_date:12-25",
+    "on_date:12-31",
+    "on_birthday",
+]
+
+[[rules]]
+on = "on_time:06:00-11:59"
+pose = "wave"
+pose_secs = 4.0
+phrases = [
+    "¡Buenos días! ¿Ya desayunaste?",
+    "¡Buenos días! Hoy va a ser un gran día.",
+    "¡Arriba! Te estaba esperando."
+]
+bubble_secs = 5.5
+particles = "sparkle"
+
+[[rules]]
+on = "on_time:12:00-18:59"
+pose = "happy"
+pose_secs = 3.5
+phrases = [
+    "¡Buenas tardes! ¿Cómo va todo?",
+    "¡Buenas tardes! No te saltes la comida, ¿eh?"
+]
+bubble_secs = 5.5
+particles = "sparkle"
+
+[[rules]]
+on = "on_time:19:00-23:29"
+pose = "wink"
+pose_secs = 3.5
+phrases = [
+    "¡Buenas noches! Ya casi toca descansar.",
+    "¡Buenas noches! ¿Qué tal estuvo tu día?"
+]
+bubble_secs = 5.5
+particles = "heart"
+
+[[rules]]
+on = "on_time:01:00-04:59"
+pose = "pout"
+pose_secs = 5.0
+phrases = [
+    "Ya pasó la una de la mañana… ¡a dormir!",
+    "¿Todavía sigues aquí a esta hora? Lo que sea puede esperar a mañana.",
+    "Es de madrugada. Cinco minutos más y a la cama, ¿trato?"
+]
+bubble_secs = 6.5
+
+# Las fechas van al final para que ganen al saludo normal si coinciden.
+[[rules]]
+on = "on_date:01-01"
+pose = "dance"
+pose_secs = 6.0
+phrases = ["¡Feliz Año Nuevo! Que este sea el mejor."]
+bubble_secs = 7.0
+particles = "sparkle"
+particle_count = 10
+
+[[rules]]
+on = "on_date:02-14"
+pose = "shy"
+pose_secs = 5.0
+phrases = ["¡Feliz San Valentín! Esto es para ti…"]
+bubble_secs = 7.0
+particles = "heart"
+particle_count = 10
+
+[[rules]]
+on = "on_date:10-31"
+pose = "surprised"
+pose_secs = 4.0
+phrases = ["¡Buu! ¿Te asusté? ¡Feliz Halloween!"]
+bubble_secs = 7.0
+particles = "sparkle"
+particle_count = 8
+
+[[rules]]
+on = "on_date:12-24"
+pose = "happy"
+pose_secs = 5.0
+phrases = ["¡Feliz Nochebuena! ¿Ya está lista la cena?"]
+bubble_secs = 7.0
+particles = "sparkle"
+particle_count = 8
+
+[[rules]]
+on = "on_date:12-25"
+pose = "jump"
+pose_secs = 4.0
+phrases = ["¡Feliz Navidad! ¿Ya abriste tus regalos?"]
+bubble_secs = 7.0
+particles = "heart"
+particle_count = 10
+
+[[rules]]
+on = "on_date:12-31"
+pose = "happy"
+pose_secs = 5.0
+phrases = ["¡Último día del año! Gracias por pasarlo conmigo."]
+bubble_secs = 7.0
+particles = "heart"
+particle_count = 10
+
+[[rules]]
+on = "on_birthday"
+pose = "dance"
+pose_secs = 7.0
+phrases = [
+    "¡Feliz cumpleaños! Hoy el día es todo tuyo.",
+    "¡Es tu cumple! Pide un deseo, yo sostengo el pastel."
+]
+bubble_secs = 8.0
+particles = "heart"
+particle_count = 10

@@ -1,0 +1,35 @@
+id = "kiku-jardinera"
+name = "Kiku Jardinera"
+author = "Vasitos & AagneyJLenis"
+version = "1.0.0"
+description = "Kiku cuida su plantita cada 50 minutos y te lo cuenta a su manera tsundere. De vez en cuando saca la regadera. Se ve mejor con Kiku, pero funciona con cualquier chibi."
+min_app_version = "3.18.0"
+capabilities = ["bubbles", "poses", "particles", "toys"]
+activation_events = ["on_interval:50", "on_interval:180"]
+
+[[rules]]
+on = "on_interval:50"
+cooldown_secs = 1800.0
+pose = "curious"
+pose_secs = 8.0
+phrases = [
+    "Mira, ya le salió otra hojita. ¡N-no es que quisiera enseñártela!",
+    "Hoy está más verde. No es por ti, ¿eh? Es que la cuido bien.",
+    "La estoy regando yo, así que tú toma agua también. ¡No me hagas repetirlo!",
+    "Le puse tu nombre… ¡A la maceta! ¡Solo a la maceta!",
+    "Shh, está creciendo. Puedes mirar, pero solo un ratito.",
+    "Si la dejo sola se pone triste. L-lo digo por la planta, no por mí."
+]
+bubble_secs = 6.5
+particles = "sparkle"
+particle_count = 5
+
+[[rules]]
+on = "on_interval:180"
+cooldown_secs = 7200.0
+phrases = [
+    "¡Eh, mi regadera! ¡No te quedes mirando, ayúdame!",
+    "¡Se me escapó la regadera! ¡N-no te rías!"
+]
+bubble_secs = 4.0
+spawn_toy = "watering_can"
