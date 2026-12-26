@@ -1,45 +1,48 @@
-# Chibi Extensions — Catálogo Oficial de Extensiones
+# Chibi Extensions — Official Extensions Catalog
 
-Repositorio oficial y desacoplado de extensiones para **[Chibi Companion](https://github.com/Vasitos/chibi-companion)** (personajes `.chibipack`, temas independientes `.chibitheme`, packs de sonidos `.chibisound` y plugins `.chibiext`).
+Official, decoupled extensions catalog for **[Chibi Companion](https://github.com/Vasitos/chibi-companion)** — hosting downloadable characters (`.chibipack`), standalone themes (`.chibitheme`), sound packs (`.chibisound`), and sandboxed Microkernel plugins (`.chibiext`).
 
-> **Aplicación principal:** [github.com/Vasitos/chibi-companion](https://github.com/Vasitos/chibi-companion)
-> **Catálogo JSON en vivo:** `https://github.com/Vasitos/chibi-extensions/releases/download/catalog/extensions.json`
+- **Core App Repository:** [github.com/Vasitos/chibi-companion](https://github.com/Vasitos/chibi-companion)
+- **Live Catalog JSON:** `https://github.com/Vasitos/chibi-extensions/releases/download/catalog/extensions.json`
+- **Releases:** [Rolling Catalog](https://github.com/Vasitos/chibi-extensions/releases/tag/catalog) · [v1.0.0](https://github.com/Vasitos/chibi-extensions/releases/tag/v1.0.0)
 
-## Separación de responsabilidades
+## Why a Separate Repository?
 
-Este repositorio mantiene el ecosistema de extensiones **100 % separado del binario en Rust**:
-- Agregar o actualizar un personaje, tema, sonido o plugin **aquí** publica el catálogo en ~15 segundos **sin compilar Rust** y **sin generar una versión nueva de Chibi Companion**.
-- Los usuarios reciben las actualizaciones directamente dentro de **Chibi Studio → Extensiones**.
+Keeping extensions decoupled from the native Rust binary means:
+- Adding or updating a character, theme, sound pack, or plugin publishes in **~15 seconds** with **zero Rust builds** and **zero app version bumps**.
+- Users receive extension updates directly inside **Chibi Studio → Extensions** without reinstalling Chibi Companion.
+- If an extension needs a new engine capability (e.g., a new `PluginCapability`, `PluginEvent`, `ThemeMotif`, or `SpriteKey`), implement it in **[Vasitos/chibi-companion](https://github.com/Vasitos/chibi-companion)** first and set `min_app_version` here.
 
-### ¿Cuándo una extensión requiere cambios en la app principal?
-Si tu extensión necesita:
-- Un nuevo **evento de activación** o **permiso/capacidad** (`PluginCapability`) que aún no existe en `src/plugin_host.rs`,
-- Un nuevo **estilo de iconos vectoriales** o **motivo animado** en `src/theme.rs` / `src/studio/widgets.rs`, o
-- Una nueva **pose semántica** en `src/character.rs`,
+## Documentation
 
-entonces primero abre el cambio en el repositorio principal: **[Vasitos/chibi-companion](https://github.com/Vasitos/chibi-companion)** y referencia aquí la versión mínima requerida (`min_app_version`).
+- **[Architecture & Microkernel Overview](docs/ARCHITECTURE.md)** — decoupled catalog workflow, VS Code-style Microkernel plugin host, capability sandbox, and Mermaid diagrams.
+- **[Extensions Reference Guide](docs/EXTENSIONS_GUIDE.md)** — full specification for `.chibipack`, `.chibitheme`, `.chibisound`, and `.chibiext` manifests.
+- **[Contributing Guide](docs/CONTRIBUTING.md)** — how to submit new packs, version updates, licensing rules, and cross-repo coordination.
+- **[AGENTS.md](AGENTS.md)** — guide & skills for AI coding agents working in this repository.
 
-## Estructura del repositorio
+## Repository Layout
 
 ```text
 chibi-extensions/
-├── characters/<id>/     # Personajes descargables (.chibipack)
-├── themes/<id>/         # Temas independientes (.chibitheme)
-├── sounds/<id>/         # Packs de sonidos (.chibisound)
-├── plugins/<id>/        # Plugins sandboxed (.chibiext)
+├── characters/<id>/        # Downloadable characters (.chibipack)
+├── themes/<id>/            # Standalone UI themes (.chibitheme)
+├── sounds/<id>/            # Zero-RAM sound packs (.chibisound)
+├── plugins/<id>/           # Sandboxed Microkernel plugins (.chibiext)
+├── docs/                   # Architecture, schemas & contributor docs
 ├── scripts/
-│   └── build_catalog.py # Validador y empaquetador (SHA-256 + extensions.json)
+│   └── build_catalog.py    # Validator, packager & SHA-256 catalog builder
 ├── .github/workflows/
-│   └── publish-catalog.yml
-├── .agents/skills/      # Skills para agentes IA
-└── AGENTS.md            # Guía para agentes IA
+│   └── publish-catalog.yml # Zero-build rolling release workflow
+├── .agents/skills/         # AI agent skills per extension type
+└── AGENTS.md
 ```
 
-## Validación local
+## Local Validation
 
 ```bash
 python3 scripts/build_catalog.py --validate
 ```
 
-## Créditos y colaboradores
-Creado y mantenido por **Vasitos** junto a **AagneyJLenis**.
+## Maintainers & Contributors
+
+Created and maintained by **Vasitos** and **AagneyJLenis**.
