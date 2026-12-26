@@ -1,0 +1,190 @@
+name = "Endercito"
+author = "Vasitos"
+version = "1.0.0"
+description = "Un enderman bebé que se perdió en el Bosque Distorsionado del Nether. No habla: hace vwoops, chirridos y gestos (con traducción aproximada). Incluye 30 poses en vóxeles, animaciones, tema propio Bosque Distorsionado y voz propia desde Chibi Companion 3.19. Personaje de fans, no oficial."
+default_size = 195
+music_silent = true
+high_drop_threshold_px = 120.0
+
+[sprites]
+idle = "sprites/idle.png"
+blink = "sprites/blink.png"
+sitting_idle = "sprites/sitting_idle.png"
+wave = "sprites/wave.png"
+walk = "sprites/walk.png"
+run = "sprites/run.png"
+happy = "sprites/happy.png"
+jump = "sprites/jump.png"
+wink = "sprites/wink.png"
+shy = "sprites/shy.png"
+pout = "sprites/pout.png"
+angry = "sprites/angry.png"
+surprised = "sprites/surprised.png"
+cry = "sprites/cry.png"
+sleep = "sprites/sleep.png"
+relax = "sprites/relax.png"
+drinking = "sprites/drinking.png"
+snack = "sprites/snack.png"
+drag = "sprites/drag.png"
+fall = "sprites/fall.png"
+climb = "sprites/climb.png"
+music = "sprites/music.png"
+music_hype = "sprites/music_hype.png"
+popcorn = "sprites/popcorn.png"
+study = "sprites/study.png"
+curious = "sprites/curious.png"
+peek = "sprites/peek.png"
+gaming = "sprites/gaming.png"
+dance = "sprites/dance_1.png"
+hard_land = "sprites/hard_land.png"
+
+[animations]
+idle = { frames = ["sprites/idle.png", "sprites/idle_2.png"], fps = 1.6 }
+wave = { frames = ["sprites/wave.png", "sprites/wave_2.png"], fps = 3.5 }
+walk = { frames = ["sprites/walk.png", "sprites/walk_2.png", "sprites/walk_3.png", "sprites/walk_4.png"], fps = 7.0 }
+run = { frames = ["sprites/run.png", "sprites/run_2.png", "sprites/run_3.png", "sprites/run_4.png"], fps = 10.0 }
+dance = { frames = ["sprites/dance_1.png", "sprites/dance_3.png", "sprites/dance_2.png", "sprites/dance_3.png"], fps = 4.5 }
+music_hype = { frames = ["sprites/music_hype.png", "sprites/music_hype_2.png"], fps = 4.0 }
+sleep = { frames = ["sprites/sleep.png", "sprites/sleep_2.png"], fps = 1.4 }
+
+# Endermen do not talk: each phrase plays one of these calls at random.
+[voice]
+calls = [
+    # vwoop
+    [
+        { start_s = 0.00, dur_s = 0.34, freq_hz = 210.0, freq_end_hz = 640.0, gain = 0.55, wave = "warm_pad" },
+        { start_s = 0.00, dur_s = 0.30, freq_hz = 106.0, freq_end_hz = 318.0, gain = 0.22, wave = "soft_square" },
+    ],
+    # vrrrp?
+    [
+        { start_s = 0.00, dur_s = 0.05, freq_hz = 250.0, gain = 0.34, wave = "soft_square" },
+        { start_s = 0.06, dur_s = 0.05, freq_hz = 270.0, gain = 0.34, wave = "soft_square" },
+        { start_s = 0.12, dur_s = 0.05, freq_hz = 295.0, gain = 0.34, wave = "soft_square" },
+        { start_s = 0.18, dur_s = 0.05, freq_hz = 325.0, gain = 0.34, wave = "soft_square" },
+        { start_s = 0.24, dur_s = 0.26, freq_hz = 340.0, freq_end_hz = 720.0, gain = 0.55, wave = "warm_pad" },
+    ],
+    # mrroo
+    [
+        { start_s = 0.00, dur_s = 0.16, freq_hz = 320.0, freq_end_hz = 520.0, gain = 0.45, wave = "warm_pad" },
+        { start_s = 0.13, dur_s = 0.42, freq_hz = 520.0, freq_end_hz = 190.0, gain = 0.55, wave = "warm_pad" },
+        { start_s = 0.13, dur_s = 0.36, freq_hz = 262.0, freq_end_hz = 96.0, gain = 0.16, wave = "soft_square" },
+    ],
+    # chirp chirp
+    [
+        { start_s = 0.00, dur_s = 0.12, freq_hz = 420.0, freq_end_hz = 760.0, gain = 0.50, wave = "warm_pad" },
+        { start_s = 0.17, dur_s = 0.16, freq_hz = 480.0, freq_end_hz = 940.0, gain = 0.50, wave = "warm_pad" },
+    ],
+    # wuh-wuuh
+    [
+        { start_s = 0.00, dur_s = 0.20, freq_hz = 180.0, freq_end_hz = 260.0, gain = 0.55, wave = "warm_pad" },
+        { start_s = 0.22, dur_s = 0.22, freq_hz = 240.0, freq_end_hz = 340.0, gain = 0.55, wave = "warm_pad" },
+        { start_s = 0.42, dur_s = 0.34, freq_hz = 340.0, freq_end_hz = 210.0, gain = 0.50, wave = "warm_pad" },
+        { start_s = 0.42, dur_s = 0.34, freq_hz = 346.0, freq_end_hz = 204.0, gain = 0.30, wave = "warm_pad" },
+    ],
+    # bwip (teleport)
+    [
+        { start_s = 0.00, dur_s = 0.22, freq_hz = 1150.0, freq_end_hz = 180.0, gain = 0.45, wave = "crystal" },
+        { start_s = 0.16, dur_s = 0.22, freq_hz = 240.0, freq_end_hz = 980.0, gain = 0.45, wave = "crystal" },
+    ],
+]
+
+[theme]
+name = "Bosque Distorsionado"
+is_dark = true
+motif = "sparkles"
+animated_background = true
+icon_style = "default"
+corner_radius = 6
+font = "theme/font.ttf"
+particle_colors = ["#DD45FF", "#F3B4FF", "#2BD4C4", "#14B39F", "#9A27E0"]
+bg = "#0D1518"
+surface = "#142226"
+hover = "#1C3236"
+border = "#2B5355"
+text = "#E6F7F3"
+text_muted = "#93BDB9"
+accent = "#2BD4C4"
+accent_hover = "#E07BFF"
+accent_text = "#062320"
+bubble_bg = "#1B1028"
+bubble_border = "#D63BFA"
+bubble_text = "#F6E3FF"
+
+[license]
+id = "vasitos-fan-noncommercial"
+name = "Fan Pack No Comercial"
+holder = "Vasitos"
+allow_in_app = true
+allow_other_apps = false
+allow_derivatives = false
+allow_redistribution = false
+allow_commercial = false
+summary = "Personaje de fans inspirado en los enderman de Minecraft, con modelo, texturas y sonidos hechos desde cero. No es un producto oficial de Minecraft ni está aprobado por Mojang o Microsoft, ni asociado con ellos. Uso personal y no comercial. Fuente Jersey 20 (escalada) bajo licencia SIL OFL 1.1."
+
+[phrases]
+intro = [
+    "¡Bwip! *aparece con un bloque de tierra*",
+    "¿Vrrp? (¿aquí es el Nether?)",
+    "Vwoop… *te mira un segundo y baja la vista*"
+]
+outro = [
+    "Mrroo… *guarda su bloque y se teletransporta*",
+    "¡Bwip! (vuelve al Bosque Distorsionado)"
+]
+wave = [
+    "¡Vwoop vwoop! *agita un brazo larguísimo*",
+    "¿Vrrp? (¿seguimos siendo amigos?)",
+    "Wuh-wuuh. *te saluda sin mirarte a los ojos*"
+]
+happy = [
+    "¡Chirp chirp! *suelta partículas moradas*",
+    "¡Vwoop! (eso salió muy bien)",
+    "Prrrr… *vibra de felicidad*"
+]
+wink = [
+    "*guiña un ojo* …vrp.",
+    "¡Bwip! (nadie vio que moví ese bloque)"
+]
+dance = [
+    "¡Vwoop, vwoop, vwoop! *baile raro del End*",
+    "*sus brazos van a un ritmo y sus piernas a otro*"
+]
+pet = [
+    "Prrrr… *se le encienden los ojos*",
+    "¿Vrrp? (otra vez, por favor)",
+    "*se queda quietecito* …mrroo."
+]
+drag = [
+    "¡¿VWOOP?! *patalea en el aire*",
+    "¡Vrrr! (yo cargo los bloques, no al revés)",
+    "¡Bwip! ¡Bwip! *intenta teletransportarse*"
+]
+wake = [
+    "Mrroo… *parpadea despacio*",
+    "¿Vrrp…? (soñaba con fruta coral)"
+]
+peek_caught = [
+    "¡Bwip! *esconde un bloque detrás de la espalda*",
+    "*desvía la mirada* …vrp."
+]
+angry = [
+    "¡VRRRAAH! (¡me miraste a los ojos!)",
+    "*abre la boca y tiembla* ¡Vrrrrr!"
+]
+pout = [
+    "Hrrm. *se cruza de brazos*",
+    "…vrp. (nadie quiere ver mi bloque)"
+]
+snack = [
+    "Ñam, ñam. ¡Bwip! *la fruta coral lo movió un poquito*",
+    "¡Chirp! (esto sabe a teletransporte)"
+]
+tea = [
+    "Slurp… *no es agua, así que todo bien*",
+    "Vwoop. (calentito, como el Nether)"
+]
+hard_land = [
+    "¡Vwomp! *ve estrellitas moradas*",
+    "Mrroo… (olvidé teletransportarme)",
+    "¡Bwip! …*tarde*"
+]

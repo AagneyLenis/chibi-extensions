@@ -19,6 +19,7 @@ Key sections in `character.toml`:
 - `[theme]` — optional character-specific UI palette, `motif`, `animated_background`, `icon_style`, `corner_radius`, `font`
 - `[license]` — required license & permissions metadata (`id`, `name`, `holder`, `allow_in_app`, `allow_other_apps`, `allow_derivatives`, `allow_redistribution`, `allow_commercial`, `summary`)
 - `[phrases]` — localized dialogue arrays
+- `[voice]` — optional sounds for characters that do not talk (app 3.19+; older apps ignore it). `calls` is a list of note groups, using the same notes as sound packs; one is played at random with each of the character's own phrases. Keep calls under 1 second. See `characters/endercito/`.
 
 ## 2. Standalone Theme Packs (`themes/<id>/` → `.chibitheme`)
 
@@ -59,6 +60,7 @@ Directory: `sounds/<id>/soundpack.toml` (+ optional `.wav` files, total ≤ 16 M
 
 Prefer zero-RAM synthesized chimes using `[[timer_notes]]` and `[[ping_notes]]`:
 - `start_s`, `dur_s`, `freq_hz`, `gain`
+- `freq_end_hz` — optional pitch the note slides to (app 3.19+; older apps play a steady note)
 - `wave`: `"bell"` | `"crystal"` | `"zen"` | `"soft_square"` | `"warm_pad"`
 
 ## 4. Sandboxed Plugins (`plugins/<id>/` → `.chibiext`)
