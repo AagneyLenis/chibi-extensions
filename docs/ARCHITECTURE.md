@@ -13,7 +13,7 @@ flowchart LR
     C --> D["Build .chibipack / .chibitheme / .chibisound / .chibiext + SHA-256"]
     D --> E["Upsert GitHub Release: catalog (--clobber)"]
     E --> F["Chibi Studio polls extensions.json"]
-    F --> G["1-click verified install or atomic update"]
+    F --> G["1-click verified install, automatic update or return to an older version"]
 ```
 
 ### Responsibility Boundary

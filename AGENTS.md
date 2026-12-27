@@ -41,4 +41,6 @@ python3 scripts/build_catalog.py --validate
 ## Release Model
 
 - Every push to `main` runs `.github/workflows/publish-catalog.yml`, which validates all packs, builds `.chibipack`, `.chibitheme`, `.chibisound`, `.chibiext`, and `extensions.json` with SHA-256 checksums, and updates the rolling `catalog` GitHub Release (`--clobber`).
+- Every published version stays available: the script also packs the last 5 older versions of each character from the git history (`<id>-<version>.chibipack`) so users can go back, and lists the hash of all of them (`known_hashes`) so the app never auto-updates a character the user edited. Do not squash or rewrite `main`, and never change a pack without bumping its `version`.
+- `mochi-cat`, `reizon`, `rias` and `sunny-star` ship inside the app (`../chibi-companion/characters/`) and do not belong here.
 - Zero Rust compilation; updates go live in Chibi Studio within ~15 seconds.

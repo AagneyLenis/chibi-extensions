@@ -10,7 +10,7 @@ Thank you for helping grow the Chibi Companion ecosystem!
    - Sound packs → `sounds/<slug>/`
    - Plugins → `plugins/<slug>/`
 2. **Use lowercase kebab-case IDs** (`a-z`, `0-9`, `-`, `_`).
-3. **Bump `version` (SemVer)** whenever modifying an existing extension so Chibi Studio notifies installed users.
+3. **Bump `version` (SemVer)** whenever modifying an existing extension: installed characters update themselves to it, and users can go back to the previous versions.
 4. **Declare clear licensing & minimal capabilities:**
    - Characters must include a `[license]` block.
    - Plugins must request only the `capabilities` they actually use.
