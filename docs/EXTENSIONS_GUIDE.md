@@ -18,7 +18,7 @@ Key sections in `character.toml`:
 - `[sprites]`, `[animations]`, `[[skins]]`
 - `[theme]` — optional character-specific UI palette, `motif`, `animated_background`, `icon_style`, `corner_radius`, `font`
 - `[license]` — required license & permissions metadata (`id`, `name`, `holder`, `allow_in_app`, `allow_other_apps`, `allow_derivatives`, `allow_redistribution`, `allow_commercial`, `summary`)
-- `[phrases]` — localized dialogue arrays
+- `[phrases]` — localized dialogue arrays. `ball_ready`, `ball_throw`, `ball_catch` and `ball_win` are used while playing catch over Chibi Link, and `game_invite`, `game_accept`, `game_win`, `game_lose`, `tag_chase`, `tag_run`, `dance_off`, `versus` and `movie` in the mini games between chibis (app 3.20+; older apps ignore them); without them the app speaks its own default lines
 - `[voice]` — optional sounds for characters that do not talk (app 3.19+; older apps ignore it). `calls` is a list of note groups, using the same notes as sound packs; one is played at random with each of the character's own phrases. Keep calls under 1 second. See `characters/endercito/`.
 
 ## 2. Standalone Theme Packs (`themes/<id>/` → `.chibitheme`)

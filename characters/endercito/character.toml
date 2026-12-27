@@ -1,6 +1,6 @@
 name = "Endercito"
 author = "Vasitos"
-version = "1.0.0"
+version = "1.0.1"
 description = "Un enderman bebé que se perdió en el Bosque Distorsionado del Nether. No habla: hace vwoops, chirridos y gestos (con traducción aproximada). Incluye 30 poses en vóxeles, animaciones, tema propio Bosque Distorsionado y voz propia desde Chibi Companion 3.19. Personaje de fans, no oficial."
 default_size = 195
 music_silent = true
@@ -187,4 +187,60 @@ hard_land = [
     "¡Vwomp! *ve estrellitas moradas*",
     "Mrroo… (olvidé teletransportarme)",
     "¡Bwip! …*tarde*"
+]
+ball_ready = [
+    "¿Vrrp? (¿eso es una perla?)",
+    "¡Bwip! *estira sus brazos larguísimos*",
+    "¡Vwoop! (a mí, a mí)"
+]
+ball_throw = [
+    "¡Vwoop! *la lanza sin mirarte a los ojos*",
+    "¡Bwip! (atrapa la perla)",
+    "Vrrr… ¡vwomp! *tiro con teletransporte*"
+]
+ball_catch = [
+    "¡Chirp! *la abraza como si fuera un bloque*",
+    "¡Bwip! *se teletransporta y la atrapa*",
+    "Prrr… (buen pase)"
+]
+ball_win = [
+    "¡Chirp chirp! (mejor que mover bloques)",
+    "¿Vrrp? (¿otra vez, por favor?)",
+    "Prrrr… *guarda la pelota con sus bloques*"
+]
+game_invite = [
+    "¿Vrrp? (¿piedra, bloque o tijera?)",
+    "¡Vwoop! *te reta con los brazos en alto*"
+]
+game_accept = [
+    "¡Bwip! (acepto)",
+    "Vrrr… *se pone muy serio*"
+]
+game_win = [
+    "¡Chirp chirp! *salta con un bloque*",
+    "¡Vwoop! (gané, gané)"
+]
+game_lose = [
+    "Mrroo… *mira al suelo*",
+    "¿Vrrp? (¿otra, por favor?)"
+]
+tag_chase = [
+    "¡VWOOP! *estira los brazos hacia ti*",
+    "¡Bwip! (te voy a alcanzar)"
+]
+tag_run = [
+    "¡Bwip! ¡Bwip! *se teletransporta un poquito*",
+    "Prrr… (muy lento)"
+]
+dance_off = [
+    "¡Vwoop, vwoop! *baile raro del End*",
+    "*brazos por un lado, piernas por otro*"
+]
+versus = [
+    "¡Chirp! (cuidado, un creeper)",
+    "Vrrr… *aprieta todos los botones*"
+]
+movie = [
+    "¿Vrrp? (¿eso se come?)",
+    "Mrroo… *se tapa los ojos si lo miran*"
 ]

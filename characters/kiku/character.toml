@@ -1,6 +1,6 @@
 name = "Kiku"
 author = "Vasitos"
-version = "1.0.4"
+version = "1.0.5"
 description = "Kiku, la elfa tsundere de Todoroki (25 años oficiales, y punto). Incluye las 30 poses completas, animaciones multiframe, aterrizaje indignado, tema propio Todoroki Blossom y skin alternativa Casual Tokio."
 default_size = 195
 music_silent = true
@@ -157,4 +157,60 @@ hard_land = [
     "¡oye! ¿estás loco? casi arruinas mi vestido y la corona.",
     "mattaku... caí de pie, obvio, pero no vuelvas a soltarme desde allá arriba.",
     "¡mou! la próxima vez te dejo caer a ti en el valle de Todoroki."
+]
+ball_ready = [
+    "dale, lánzala. pero lejos de mis macetas.",
+    "¿una pelota? ...bueno, solo un rato.",
+    "apunta bien, que traigo la corona puesta."
+]
+ball_throw = [
+    "ahí te va. no digas que no avisé.",
+    "atrápala, que no pienso ir por ella.",
+    "ganbatte, que esta va con ganas."
+]
+ball_catch = [
+    "obvio que la atrapé.",
+    "¡mou! casi me das en la corona.",
+    "hmph... buen pase. dije buen, no perfecto."
+]
+ball_win = [
+    "ya, suficiente. ...¿mañana otra?",
+    "no me estaba divirtiendo. bueno, un poquito.",
+    "mattaku... hasta me despeiné. valió la pena."
+]
+game_invite = [
+    "¿piedra, papel o tijera? el que pierda riega.",
+    "te reto. y no, no estoy aburrida."
+]
+game_accept = [
+    "va. pero no te pongas a llorar.",
+    "bueno... solo porque insistes."
+]
+game_win = [
+    "obvio que gané.",
+    "experiencia, le llaman. siguiente."
+]
+game_lose = [
+    "¿¡eh!? eso fue suerte.",
+    "mou... la revancha. ahora."
+]
+tag_chase = [
+    "¡oye, vuelve acá!",
+    "corre, que tengo una maceta y puntería."
+]
+tag_run = [
+    "¿con esas piernas? suerte.",
+    "las elfas corremos mejor, obvio."
+]
+dance_off = [
+    "mira y no digas nada.",
+    "solo es un pasito... bueno, dos."
+]
+versus = [
+    "no me robes el loot, bobo.",
+    "mattaku... yo te cubro. otra vez."
+]
+movie = [
+    "pasa palomitas. y no hagas spoilers.",
+    "shhh. no estoy llorando, es alergia."
 ]
