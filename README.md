@@ -25,9 +25,9 @@
 
 | | What it does | In the catalog |
 | --- | --- | --- |
-| **[Characters](characters)** | Change who lives on your desktop, with her own poses, phrases and theme. | Kiku, DRX Akali (Elite), Endercito |
+| **[Characters](characters)** | Change who lives on your desktop, with her own poses, phrases and theme. | Kiku, Bengala, DRX Akali (Elite), Endercito |
 | **[Themes](themes)** | Recolor the app, the menus and the speech bubbles. | Cozy Café, Cyberpunk Neon, Dracula Velvet, Matcha Garden, Midnight Starlight, Retro Terminal, Sakura Cream, Winter Frost |
-| **[Sounds](sounds)** | Change the timer alarm and the alerts. | Anime Sparkle, Lo-Fi Cozy, Music Box, Nature Zen, Retro Arcade, Sci-Fi HUD |
+| **[Sounds](sounds)** | Change the timer alarm and the alerts. | Anime Sparkle, Feria Nocturna, Lo-Fi Cozy, Music Box, Nature Zen, Retro Arcade, Sci-Fi HUD |
 | **[Plugins](plugins)** | Teach your chibi to react to something new. | See below |
 
 ## Install one
@@ -118,7 +118,7 @@ The catalog itself is a file the app reads: [`extensions.json`](https://github.c
 
 Each character has its own license, in the `[license]` section of its `character.toml`:
 
-- **Kiku** may only be used inside official Vasitos apps.
+- **Kiku** and **Bengala** may only be used inside official Vasitos apps.
 - **DRX Akali** and **Endercito** are fan-made, for personal, non-commercial use. They are not official Riot Games, Mojang or Microsoft products.
 
 Created and maintained by **Vasitos** and **AagneyJLenis**.

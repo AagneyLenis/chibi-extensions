@@ -1,0 +1,108 @@
+id = "feria-nocturna"
+name = "Feria Nocturna"
+author = "Vasitos"
+version = "1.0.0"
+description = "Cohetes que suben, estallan y llueven en campanitas. A juego con Bengala."
+
+[[timer_notes]]
+start_s = 0.0
+dur_s = 0.55
+freq_hz = 330.0
+freq_end_hz = 1760.0
+gain = 0.3
+wave = "crystal"
+
+[[timer_notes]]
+start_s = 0.58
+dur_s = 0.45
+freq_hz = 180.0
+freq_end_hz = 65.0
+gain = 0.55
+wave = "warm_pad"
+
+[[timer_notes]]
+start_s = 0.62
+dur_s = 0.5
+freq_hz = 1174.66
+gain = 0.26
+wave = "crystal"
+
+[[timer_notes]]
+start_s = 0.71
+dur_s = 0.5
+freq_hz = 1479.98
+gain = 0.26
+wave = "crystal"
+
+[[timer_notes]]
+start_s = 0.8
+dur_s = 0.5
+freq_hz = 1760.0
+gain = 0.26
+wave = "crystal"
+
+[[timer_notes]]
+start_s = 0.89
+dur_s = 0.5
+freq_hz = 2349.32
+gain = 0.26
+wave = "crystal"
+
+[[timer_notes]]
+start_s = 1.1
+dur_s = 0.4
+freq_hz = 440.0
+freq_end_hz = 2093.0
+gain = 0.26
+wave = "crystal"
+
+[[timer_notes]]
+start_s = 1.52
+dur_s = 0.45
+freq_hz = 200.0
+freq_end_hz = 70.0
+gain = 0.5
+wave = "warm_pad"
+
+[[timer_notes]]
+start_s = 1.56
+dur_s = 0.7
+freq_hz = 1174.66
+gain = 0.34
+wave = "bell"
+
+[[timer_notes]]
+start_s = 1.66
+dur_s = 0.7
+freq_hz = 1479.98
+gain = 0.3
+wave = "bell"
+
+[[timer_notes]]
+start_s = 1.76
+dur_s = 1.0
+freq_hz = 1760.0
+gain = 0.3
+wave = "bell"
+
+[[ping_notes]]
+start_s = 0.0
+dur_s = 0.16
+freq_hz = 880.0
+freq_end_hz = 1760.0
+gain = 0.28
+wave = "crystal"
+
+[[ping_notes]]
+start_s = 0.17
+dur_s = 0.35
+freq_hz = 1479.98
+gain = 0.36
+wave = "bell"
+
+[[ping_notes]]
+start_s = 0.25
+dur_s = 0.4
+freq_hz = 2349.32
+gain = 0.2
+wave = "crystal"

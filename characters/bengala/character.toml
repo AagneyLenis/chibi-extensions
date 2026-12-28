@@ -1,0 +1,238 @@
+name = "Bengala"
+author = "Vasitos"
+version = "1.0.0"
+description = "Una robot-farolillo que encendía los fuegos artificiales de una feria flotante. Cuando la feria cerró, su mecha siguió encendida: funciona con aplausos y busca a quién iluminar. Alegre, competitiva y un poco dramática. Personaje original con 30 poses, animaciones, tema Feria Nocturna y voz de pitidos y chispas."
+default_size = 205
+extension_group = "official"
+music_silent = true
+high_drop_threshold_px = 120.0
+
+[sprites]
+idle = "sprites/idle.png"
+blink = "sprites/blink.png"
+sitting_idle = "sprites/sitting_idle.png"
+wave = "sprites/wave.png"
+walk = "sprites/walk.png"
+run = "sprites/run.png"
+happy = "sprites/happy.png"
+jump = "sprites/jump.png"
+wink = "sprites/wink.png"
+shy = "sprites/shy.png"
+pout = "sprites/pout.png"
+angry = "sprites/angry.png"
+surprised = "sprites/surprised.png"
+cry = "sprites/cry.png"
+sleep = "sprites/sleep.png"
+relax = "sprites/relax.png"
+drinking = "sprites/drinking.png"
+snack = "sprites/snack.png"
+drag = "sprites/drag.png"
+fall = "sprites/fall.png"
+climb = "sprites/climb.png"
+music = "sprites/music.png"
+music_hype = "sprites/music_hype.png"
+popcorn = "sprites/popcorn.png"
+study = "sprites/study.png"
+curious = "sprites/curious.png"
+peek = "sprites/peek.png"
+gaming = "sprites/gaming.png"
+dance = "sprites/dance_1.png"
+hard_land = "sprites/hard_land.png"
+
+[animations]
+idle = { frames = ["sprites/idle.png", "sprites/idle_2.png"], fps = 1.6 }
+wave = { frames = ["sprites/wave.png", "sprites/wave_2.png"], fps = 3.5 }
+walk = { frames = ["sprites/walk.png", "sprites/walk_2.png", "sprites/walk_3.png", "sprites/walk_4.png"], fps = 7.0 }
+run = { frames = ["sprites/run.png", "sprites/run_2.png", "sprites/run_3.png", "sprites/run_4.png"], fps = 10.0 }
+dance = { frames = ["sprites/dance_1.png", "sprites/dance_3.png", "sprites/dance_2.png", "sprites/dance_3.png"], fps = 4.5 }
+music_hype = { frames = ["sprites/music_hype.png", "sprites/music_hype_2.png"], fps = 4.0 }
+sleep = { frames = ["sprites/sleep.png", "sprites/sleep_2.png"], fps = 1.4 }
+
+# One of these plays at random with each phrase.
+[voice]
+calls = [
+    # bip bip
+    [
+        { start_s = 0.00, dur_s = 0.07, freq_hz = 880.0, gain = 0.30, wave = "soft_square" },
+        { start_s = 0.10, dur_s = 0.12, freq_hz = 1174.7, gain = 0.32, wave = "soft_square" },
+    ],
+    # fiuuu... pum
+    [
+        { start_s = 0.00, dur_s = 0.40, freq_hz = 420.0, freq_end_hz = 1900.0, gain = 0.34, wave = "crystal" },
+        { start_s = 0.44, dur_s = 0.30, freq_hz = 190.0, freq_end_hz = 70.0, gain = 0.55, wave = "warm_pad" },
+        { start_s = 0.46, dur_s = 0.30, freq_hz = 1568.0, gain = 0.20, wave = "crystal" },
+        { start_s = 0.54, dur_s = 0.30, freq_hz = 2093.0, gain = 0.16, wave = "crystal" },
+    ],
+    # bi-di-dip?
+    [
+        { start_s = 0.00, dur_s = 0.06, freq_hz = 659.3, gain = 0.28, wave = "soft_square" },
+        { start_s = 0.08, dur_s = 0.06, freq_hz = 784.0, gain = 0.28, wave = "soft_square" },
+        { start_s = 0.16, dur_s = 0.20, freq_hz = 880.0, freq_end_hz = 1320.0, gain = 0.32, wave = "soft_square" },
+    ],
+    # chispitas
+    [
+        { start_s = 0.00, dur_s = 0.10, freq_hz = 2093.0, gain = 0.22, wave = "crystal" },
+        { start_s = 0.07, dur_s = 0.10, freq_hz = 2637.0, gain = 0.20, wave = "crystal" },
+        { start_s = 0.15, dur_s = 0.10, freq_hz = 2349.0, gain = 0.20, wave = "crystal" },
+        { start_s = 0.23, dur_s = 0.24, freq_hz = 3136.0, gain = 0.18, wave = "crystal" },
+    ],
+    # bwuup
+    [
+        { start_s = 0.00, dur_s = 0.24, freq_hz = 300.0, freq_end_hz = 620.0, gain = 0.40, wave = "warm_pad" },
+        { start_s = 0.05, dur_s = 0.18, freq_hz = 600.0, freq_end_hz = 1240.0, gain = 0.16, wave = "soft_square" },
+    ],
+]
+
+[theme]
+name = "Feria Nocturna"
+is_dark = true
+motif = "stars"
+animated_background = true
+icon_style = "default"
+corner_radius = 14
+particle_colors = ["#FFC24B", "#F2545B", "#7CF5D0", "#FF9DB5", "#FFF1DC"]
+bg = "#1E1026"
+surface = "#2B1833"
+hover = "#3A2145"
+border = "#5E3A6B"
+text = "#FFF1DC"
+text_muted = "#D2B3C8"
+accent = "#FF7A70"
+accent_hover = "#FFC24B"
+accent_text = "#2B1021"
+bubble_bg = "#2B1833"
+bubble_border = "#FFC24B"
+bubble_text = "#FFF1DC"
+
+[license]
+id = "vasitos-exclusive"
+name = "Vasitos Exclusive"
+holder = "Vasitos"
+allow_in_app = true
+allow_other_apps = false
+allow_derivatives = false
+allow_redistribution = false
+allow_commercial = false
+summary = "Bengala es un personaje original de Vasitos, con dibujos y sonidos hechos desde cero. Solo puede usarse dentro de aplicaciones oficiales de Vasitos."
+
+[phrases]
+intro = [
+    "¡Bip! Bengala encendida. ¿Dónde hace falta un poco de luz?",
+    "Mecha lista, chispas listas... ¿y tú? ¡Vamos!",
+    "¡Abrimos feria! Hoy la atracción principal eres tú."
+]
+outro = [
+    "Apago las luces, pero dejo una chispa por si vuelves.",
+    "Fin de la función. ¡Mañana, más fuegos!",
+    "Mecha en reposo. Buen trabajo hoy."
+]
+wave = [
+    "¡Ey! Te vi desde lo alto de la noria.",
+    "¡Bip bip! Aquí tu farolillo de guardia.",
+    "¡Hola! Llevo tres chispas guardadas para ti."
+]
+happy = [
+    "¡Fiuuu... PUM! Eso merecía fuegos artificiales.",
+    "¡Combo! ¡Combo! ¡Combo!",
+    "Mi mecha brilla un 20 % más. Lo medí."
+]
+wink = [
+    "Truco de feria: que parezca fácil.",
+    "Shhh, el gran final todavía no empieza."
+]
+dance = [
+    "¡Luces, música y chispas!",
+    "¡Que nadie se quede quieto en mi feria!",
+    "Giro, chispa, giro... ¡y pose!"
+]
+pet = [
+    "Bip... estoy calentita, ¿verdad? Es el farol.",
+    "Je, je. Cuidado con la mecha, que hace cosquillas.",
+    "Guardando este momento en memoria permanente."
+]
+drag = [
+    "¡Eh! ¡Esta atracción no estaba en el mapa!",
+    "¡Bip! ¡Altura no autorizada!",
+    "¡Con cuidado, que llevo pólvora de colores!"
+]
+wake = [
+    "Bip... reiniciando chispa. ¿Ya abrimos?",
+    "Soñaba con un cielo lleno de luces."
+]
+peek_caught = [
+    "¡No espiaba! Revisaba... las bombillas.",
+    "Bip. Me delató la mecha, ¿no?"
+]
+angry = [
+    "¡Bzzt! ¡Mecha corta, aviso!",
+    "¡Un toque más y salgo disparada!"
+]
+pout = [
+    "Bip. Una feria sin público es solo un descampado.",
+    "No estoy apagada. Estoy... en bajo consumo."
+]
+snack = [
+    "¡Dango! Tres bolitas, tres puntos extra.",
+    "Ñam. Funciono con aplausos, pero esto ayuda."
+]
+tea = [
+    "Té calentito. Mantengo la mecha lejos, por si acaso.",
+    "Pausa de farol: sorbo, brillo, sorbo."
+]
+hard_land = [
+    "¡Pum! ...ese fuego artificial era yo.",
+    "Bzzt... veo estrellitas, y no son las mías.",
+    "Aterrizaje: dos de diez. Chispas: diez de diez."
+]
+ball_ready = [
+    "¡Puesto de pelotas abierto! ¡Lanza!",
+    "Brazos extensibles: listos. ¡Bip!"
+]
+ball_throw = [
+    "¡Fiuuu! ¡Ahí va el cohete!",
+    "¡Tres, dos, uno... lanzamiento!"
+]
+ball_catch = [
+    "¡La tengo! ¡Premio para la robot!",
+    "¡Bip! Atrapada con estilo de feria."
+]
+ball_win = [
+    "¡Gran final! ¡Aplausos para ti también!",
+    "Récord de la feria. Lo apunto con luces."
+]
+game_invite = [
+    "¿Una ronda? El premio es presumir.",
+    "¡Pasen y jueguen! Tú contra mí."
+]
+game_accept = [
+    "¡Acepto! Encendiendo mecha competitiva.",
+    "¡Bip! Que empiece la función."
+]
+game_win = [
+    "¡PUM! ¡Victoria con fuegos incluidos!",
+    "¡Gané! Toma una chispa de consolación."
+]
+game_lose = [
+    "Bzzt... ¿la revancha viene con el boleto?",
+    "¡Bien jugado! Te enciendo una bengala."
+]
+tag_chase = [
+    "¡Mecha encendida, allá voy!",
+    "¡Corre, que llevo turbo de feria!"
+]
+tag_run = [
+    "¡Sigue la luz... si puedes!",
+    "¡Fiuuu! ¡A tu chispa le falta turbo!"
+]
+dance_off = [
+    "¡Pista iluminada! Supera esto.",
+    "¡Bip, bip, giro y PUM!"
+]
+versus = [
+    "¡Yo pongo las luces, tú los puntos!",
+    "¡Combo doble! ¡No lo sueltes!"
+]
+movie = [
+    "Bajo mi brillo para que veas bien.",
+    "¿Hay explosiones? Pregunto por interés profesional."
+]

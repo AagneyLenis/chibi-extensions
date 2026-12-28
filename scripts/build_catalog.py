@@ -152,6 +152,7 @@ def build_character(char_dir: pathlib.Path, out_dir: pathlib.Path, repo: str, ta
     entry = {
         "id": cid,
         "kind": "character",
+        "group": str(manifest.get("extension_group", "")),
         "name": meta["name"],
         "author": meta["author"],
         "version": meta["version"],

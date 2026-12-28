@@ -14,7 +14,7 @@ Optional directories:
 - `theme/font.ttf` (or `.otf`) — lightweight OFL font (≤ 2 MiB)
 
 Key sections in `character.toml`:
-- Metadata: `name`, `author`, `version` (SemVer), `description`, `default_size`, `high_drop_threshold_px`
+- Metadata: `name`, `author`, `version` (SemVer), `description`, `default_size`, `high_drop_threshold_px`, `extension_group` (`"official"` or `"unofficial"`: the section of the Extensions tab, app 3.23+; without it, unofficial)
 - `[sprites]`, `[animations]`, `[[skins]]`
 - `[theme]` — optional character-specific UI palette, `motif`, `animated_background`, `icon_style`, `corner_radius`, `font`
 - `[license]` — required license & permissions metadata (`id`, `name`, `holder`, `allow_in_app`, `allow_other_apps`, `allow_derivatives`, `allow_redistribution`, `allow_commercial`, `summary`)
