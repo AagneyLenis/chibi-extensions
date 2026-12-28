@@ -30,6 +30,11 @@ This repository (`Vasitos/chibi-extensions`) is the **official, zero-Rust-build 
 - Respect `[license]` restrictions (e.g. `kiku` is `vasitos-exclusive`).
 - Always use `assets/app-icon.png` as the `.chibipack` archive `icon.png`.
 
+## README
+
+- `README.md` (English) and `README.es.md`: keep both in step, and add every new extension to their lists. Their demos are `assets/demos/ext-*.webp`.
+- A push that only changes docs still republishes the catalog. Add `[skip ci]` to its commit message to avoid it.
+
 ## Verification Command
 
 Always run before committing or pushing:
