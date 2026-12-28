@@ -1,0 +1,93 @@
+name = "Reizon"
+author = "ReizonTw / Community Pack"
+version = "1.1.0"
+extension_group = "unofficial"
+description = "Lobo chibi gris plateado con mechón morado, rayas azules, 28 poses completas, espíritu gamer y súper amigable."
+default_size = 195
+music_silent = true
+
+[sprites]
+idle = "sprites/idle.png"
+blink = "sprites/blink.png"
+sitting_idle = "sprites/sitting_idle.png"
+wave = "sprites/wave.png"
+walk = "sprites/walk.png"
+run = "sprites/run.png"
+happy = "sprites/happy.png"
+jump = "sprites/jump.png"
+wink = "sprites/wink.png"
+shy = "sprites/shy.png"
+pout = "sprites/pout.png"
+angry = "sprites/angry.png"
+surprised = "sprites/surprised.png"
+cry = "sprites/cry.png"
+sleep = "sprites/sleep.png"
+relax = "sprites/relax.png"
+drinking = "sprites/drinking.png"
+snack = "sprites/snack.png"
+drag = "sprites/drag.png"
+fall = "sprites/fall.png"
+climb = "sprites/climb.png"
+music = "sprites/music.png"
+music_hype = "sprites/music_hype.png"
+popcorn = "sprites/popcorn.png"
+study = "sprites/study.png"
+curious = "sprites/curious.png"
+peek = "sprites/peek.png"
+gaming = "sprites/gaming.png"
+
+[animations]
+dance = { frames = ["sprites/happy.png", "sprites/wink.png", "sprites/jump.png", "sprites/wave.png"], fps = 4.2 }
+music_hype = { frames = ["sprites/music_hype.png", "sprites/music.png", "sprites/happy.png"], fps = 3.8 }
+
+[theme]
+name = "Moonlit Wolf"
+is_dark = true
+bg = "#141726"
+surface = "#1F243B"
+hover = "#2D3454"
+border = "#4A5482"
+text = "#EEF1FF"
+text_muted = "#AEB6D9"
+accent = "#818CF8"
+accent_hover = "#A5B4FC"
+accent_text = "#121526"
+bubble_bg = "#1C2136"
+bubble_border = "#818CF8"
+bubble_text = "#F2F4FF"
+
+[license]
+id = "cc-by-nc-4.0"
+name = "CC BY-NC 4.0"
+holder = "ReizonTw"
+allow_in_app = true
+allow_other_apps = false
+allow_derivatives = false
+allow_redistribution = true
+allow_commercial = false
+summary = "Uso personal y no comercial con atribución a ReizonTw."
+
+[phrases]
+intro = ["¡Holaa! ¡Reizon reportándose!", "¡Auuu~! ¡Ya llegué!", "¡Listo para acompañarte hoy!"]
+outro = ["¡Nos vemos pronto! ¡Auuu~!", "¡Descansa mucho, bye!", "¡Hasta la próxima partida!"]
+wave = ["¡Hey! ¡Aquí estoy!", "¡Todo bien por acá!", "¡Ánimo, tú puedes!"]
+happy = ["¡Auuu, yaaay!", "¡Genial~!", "¡Qué buen día!"]
+wink = ["¡Con todo el estilo!", "Todo bajo control~", "¡Pura buena vibra!"]
+dance = ["¡A mover la colita!", "¡Ritmo lobuno~!", "¡Vibing!"]
+pet = ["¡Jeje, detrás de las orejas!", "¡Aww, gracias!", "¡Qué buenos mimos~!"]
+drag = ["¡Ey, cuidado con mi cola!", "¡Estoy volando!", "¡Woooah~!"]
+wake = ["Mmm... ¡ya desperté!", "¡Ups, me dormí abrazando mi cola!"]
+peek_caught = ["¡Ups, me cachaste!", "¡Solo miraba tantito!", "¡Yo no vi nada~!"]
+ball_ready = ["¡Auuu~! ¡Pásala!", "¡Orejas arriba, listo!", "¡Player 2 listo!"]
+ball_throw = ["¡Ahí te va, compa!", "¡Tiro cargado!", "¡Atrápala, auuu~!"]
+ball_catch = ["¡La cacé al vuelo!", "¡Combo x2!", "¡Qué pase tan pro!"]
+ball_win = ["¡GG! ¡Qué partidaza!", "¡Auuu! ¿Revancha?", "¡Somos la mejor manada!"]
+game_invite = ["¡Ey, piedra, papel o tijera!", "¡Reto de manada, auuu~!"]
+game_accept = ["¡Dale, estoy listo!", "¡Player 2 acepta!"]
+game_win = ["¡GG! ¡Victoria lobuna!", "¡Auuu! ¡Gané!"]
+game_lose = ["¡Uy, me ganaste! ¡Bien jugado!", "¡GG! Quiero revancha"]
+tag_chase = ["¡Te huelo, voy por ti!", "¡Modo cacería, auuu~!"]
+tag_run = ["¡Este lobo tiene turbo!", "¡Atrápame si puedes!"]
+dance_off = ["¡Mira cómo muevo la colita!", "¡Paso lobuno~!"]
+versus = ["¡Yo voy de tanque!", "¡Push, push, push!"]
+movie = ["¡Pasa las palomitas, compa!", "¡Uff, esta parte es épica!"]

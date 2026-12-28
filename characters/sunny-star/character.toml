@@ -1,0 +1,74 @@
+name = "Sunny Star"
+author = "Chibi Companion"
+version = "1.1.1"
+extension_group = "default"
+description = "Una estrellita chibi alegre con audífonos, palomitas y cuaderno de estudio."
+default_size = 190
+music_silent = true
+
+[sprites]
+idle = "sprites/idle.png"
+blink = "sprites/blink.png"
+wave = "sprites/wave.png"
+walk = "sprites/walk.png"
+happy = "sprites/happy.png"
+sleep = "sprites/sleep.png"
+wink = "sprites/wink.png"
+drag = "sprites/drag.png"
+music = "sprites/music.png"
+music_hype = "sprites/music_hype.png"
+popcorn = "sprites/popcorn.png"
+study = "sprites/study.png"
+curious = "sprites/curious.png"
+peek = "sprites/peek.png"
+
+[theme]
+name = "Golden Starlight"
+is_dark = true
+bg = "#191729"
+surface = "#26233D"
+hover = "#363257"
+border = "#544E82"
+text = "#FEFCE8"
+text_muted = "#C7C2DE"
+accent = "#FBBF24"
+accent_hover = "#FCD34D"
+accent_text = "#1B1626"
+bubble_bg = "#232038"
+bubble_border = "#FBBF24"
+bubble_text = "#FFFBEB"
+
+[license]
+id = "cc-by-4.0"
+name = "CC BY 4.0"
+holder = "Vasitos"
+allow_in_app = true
+allow_other_apps = true
+allow_derivatives = true
+allow_redistribution = true
+allow_commercial = true
+summary = "Personaje oficial de Chibi Companion bajo licencia CC BY 4.0 con atribución a Vasitos."
+
+[phrases]
+intro = ["¡Brillando por aquí!", "¡Hola! ¡Qué gran día!"]
+outro = ["¡Nos vemos pronto!", "¡Descansa mucho!"]
+wave = ["¡Hey~!", "¡Sigue brillando!", "¡Holaa!"]
+happy = ["¡Wuju!", "¡Genial!", "¡Lo estás haciendo súper!"]
+wink = ["¡Chispas!", "¡Con toda la actitud~"]
+dance = ["¡Ritmo estelar!", "¡A moverse~!"]
+pet = ["¡Jeje, qué bonito!", "¡Gracias por los mimos!"]
+drag = ["¡A volar por la pantalla!", "¡Wiii~!"]
+wake = ["¡Otra vez con energía!", "¡Despierta y lista!"]
+ball_ready = ["¡Aquí, aquí, brillo para que me veas!", "¡Lista para despegar!"]
+ball_throw = ["¡Pase estelar!", "¡Ahí va un cometa~!", "¡Atrápala, chispita!"]
+ball_catch = ["¡Wuju, la atrapé!", "¡Cayó del cielo!", "¡Qué pase tan brillante!"]
+ball_win = ["¡Jugamos de cinco estrellas!", "¡Otra vuelta a la órbita~!"]
+game_invite = ["¡Chispas! ¿Jugamos?", "¡Piedra, papel o estrella!"]
+game_accept = ["¡Acepto, brillando!", "¡Venga, a toda luz!"]
+game_win = ["¡Wuju! ¡Estrella ganadora!", "¡Gané, qué brillo!"]
+game_lose = ["¡Ups, me apagué un poquito!", "¡Otra, que recargo energía!"]
+tag_chase = ["¡Allá voy, como un cometa!", "¡Te alcanzo a la velocidad de la luz!"]
+tag_run = ["¡Soy una estrella fugaz!", "¡Persigue mi brillo~!"]
+dance_off = ["¡Mira cómo giro!", "¡Baile estelar~!"]
+versus = ["¡Superpoder estelar!", "¡Vamos por el puntaje máximo!"]
+movie = ["¡Palomitas de estrellas!", "¡Shhh, que ya brilla la pantalla!"]
