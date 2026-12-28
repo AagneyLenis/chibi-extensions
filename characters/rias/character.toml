@@ -1,0 +1,93 @@
+name = "Rias"
+author = "Community Pack"
+version = "1.0.2"
+extension_group = "unofficial"
+description = "Chibi expresiva de Rias con 27 sprites completos: timidez, puchero, enfado, té, galletas, carrera, caída, música, estudio y modo gamer."
+default_size = 195
+music_silent = true
+
+[sprites]
+idle = "sprites/idle.png"
+blink = "sprites/blink.png"
+sitting_idle = "sprites/sitting_idle.png"
+wave = "sprites/wave.png"
+walk = "sprites/walk.png"
+run = "sprites/run.png"
+happy = "sprites/happy.png"
+jump = "sprites/jump.png"
+wink = "sprites/wink.png"
+shy = "sprites/shy.png"
+pout = "sprites/pout.png"
+angry = "sprites/angry.png"
+surprised = "sprites/surprised.png"
+cry = "sprites/cry.png"
+sleep = "sprites/sleep.png"
+relax = "sprites/relax.png"
+drinking = "sprites/drinking.png"
+snack = "sprites/snack.png"
+drag = "sprites/drag.png"
+fall = "sprites/fall.png"
+climb = "sprites/climb.png"
+music = "sprites/music.png"
+music_hype = "sprites/music.png"
+popcorn = "sprites/popcorn.png"
+study = "sprites/study.png"
+curious = "sprites/curious.png"
+peek = "sprites/peek.png"
+gaming = "sprites/gaming.png"
+
+[theme]
+name = "Crimson Gremory"
+is_dark = true
+bg = "#1F1219"
+surface = "#2E1A24"
+hover = "#422534"
+border = "#6B3B52"
+text = "#FFF1F4"
+text_muted = "#D6AAB8"
+accent = "#F43F5E"
+accent_hover = "#FB7185"
+accent_text = "#FFFFFF"
+bubble_bg = "#2A1720"
+bubble_border = "#F43F5E"
+bubble_text = "#FFF5F7"
+
+[license]
+id = "community-fan-nc"
+name = "Fan Pack (No comercial)"
+holder = "Community Pack"
+allow_in_app = true
+allow_other_apps = false
+allow_derivatives = false
+allow_redistribution = true
+allow_commercial = false
+summary = "Pack comunitario de uso personal y no comercial dentro de Chibi Companion."
+
+[phrases]
+intro = ["¡Ara ara~ Ya llegué!", "¡Hola! Lista para acompañarte hoy", "¡Qué alegría verte de nuevo!"]
+outro = ["¡Nos vemos pronto! Cuídate mucho~", "¡Hasta luego! No olvides descansar", "¡Bye bye~!"]
+wave = ["¡Holaa~!", "¡Aquí estoy contigo!", "¡Ánimo, tú puedes!"]
+happy = ["¡Qué maravilloso!", "¡Yaaay~!", "¡Me haces muy feliz!"]
+wink = ["¡Con elegancia~!", "Todo bajo control", "¡Fácil~!"]
+dance = ["¡A celebrar!", "¡Qué buen ritmo!", "¡Yaaay!"]
+pet = ["¡Kyaa~ me da penita!", "Mmm... gracias~", "¡Qué cálido~!"]
+drag = ["¡O-oye! ¡No me levantes así!", "¡Cuidado!", "¡Bájame por favor!"]
+wake = ["Mmm... ¿me quedé dormida?", "¡Buenos días~!"]
+peek_caught = ["¡¿Eh?! ¡Solo tenía curiosidad!", "¡Yo no estaba espiando!"]
+angry = ["¡Oye, deja de molestarme!", "¡Ya basta de tantos clics!", "¡Hmph! ¡Qué atrevido!"]
+pout = ["Hmph... me tienes olvidada~", "Podrías hacerme caso, ¿no?", "Mmmph..."]
+snack = ["¡Mmm, deliciosa galleta!", "¡Un pequeño antojo~!", "¡Qué rica merienda!"]
+tea = ["Un té caliente siempre relaja~", "Pausa para el té~", "¡Qué aroma tan rico!"]
+ball_ready = ["¡Ara ara~ Lánzamela!", "Estoy lista cuando quieras~", "¡Con cuidado, por favor!"]
+ball_throw = ["¡Ahí va, con elegancia~!", "¡Atrápala, cariño!", "¡No la dejes caer~!"]
+ball_catch = ["¡La tengo~!", "¡Kyaa! Casi se me escapa", "¡Qué lanzamiento tan bonito!"]
+ball_win = ["¡Qué divertido fue jugar contigo~!", "Ara ara~ ¿una ronda más?", "¡Hacemos un equipo maravilloso!"]
+game_invite = ["Ara ara~ ¿una partidita?", "¿Piedra, papel o tijera, cariño?"]
+game_accept = ["Con mucho gusto~", "No seré blanda contigo~"]
+game_win = ["¡Fufu~ gané yo!", "La victoria me sienta bien~"]
+game_lose = ["¡Eh! ¡Eso no se vale!", "Mmmph... quiero la revancha"]
+tag_chase = ["¡No escaparás de mí~!", "¡Ven aquí, travieso!"]
+tag_run = ["¡Atrápame si puedes~!", "¡Kyaa! ¡Casi!"]
+dance_off = ["¿Bailas conmigo?", "Observa esta elegancia~"]
+versus = ["¡Esta ronda es mía!", "Ara, ¡qué buen golpe!"]
+movie = ["Acércate, compartamos palomitas~", "¡Qué romántica esta escena!"]
