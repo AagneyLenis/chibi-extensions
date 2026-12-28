@@ -1,6 +1,7 @@
 name = "Endercito"
 author = "Vasitos"
-version = "1.0.1"
+version = "1.0.2"
+extension_group = "unofficial"
 description = "Un enderman bebé que se perdió en el Bosque Distorsionado del Nether. No habla: hace vwoops, chirridos y gestos (con traducción aproximada). Incluye 30 poses en vóxeles, animaciones, tema propio Bosque Distorsionado y voz propia desde Chibi Companion 3.19. Personaje de fans, no oficial."
 default_size = 195
 music_silent = true

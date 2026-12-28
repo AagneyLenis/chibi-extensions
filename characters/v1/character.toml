@@ -1,0 +1,246 @@
+name = "V1 (ULTRAKILL)"
+author = "Community Pack"
+version = "1.0.0"
+extension_group = "unofficial"
+description = "V1, el prototipo de combate alimentado por sangre de ULTRAKILL. No habla: se comunica mediante registros de la Terminal, puntuaciones de Estilo (+PARRY, +RICOSHOT, P-RANK) y pitidos ópticos. Incluye 30 poses completas con sus brazos (Feedbacker, Knuckleblaster, Whiplash) y monedas Marksman, animaciones multiframe, Ground Slam ante caídas altas, tema propio Terminal del Infierno y voz sintetizada."
+default_size = 200
+music_silent = true
+high_drop_threshold_px = 120.0
+
+[sprites]
+idle = "sprites/idle.png"
+blink = "sprites/blink.png"
+sitting_idle = "sprites/sitting_idle.png"
+wave = "sprites/wave.png"
+walk = "sprites/walk.png"
+run = "sprites/run.png"
+happy = "sprites/happy.png"
+jump = "sprites/jump.png"
+wink = "sprites/wink.png"
+shy = "sprites/shy.png"
+pout = "sprites/pout.png"
+angry = "sprites/angry.png"
+surprised = "sprites/surprised.png"
+cry = "sprites/cry.png"
+sleep = "sprites/sleep.png"
+relax = "sprites/relax.png"
+drinking = "sprites/drinking.png"
+snack = "sprites/snack.png"
+drag = "sprites/drag.png"
+fall = "sprites/fall.png"
+climb = "sprites/climb.png"
+music = "sprites/music.png"
+music_hype = "sprites/music_hype.png"
+popcorn = "sprites/popcorn.png"
+study = "sprites/study.png"
+curious = "sprites/curious.png"
+peek = "sprites/peek.png"
+gaming = "sprites/gaming.png"
+dance = "sprites/dance_1.png"
+hard_land = "sprites/hard_land.png"
+
+[animations]
+idle = { frames = ["sprites/idle.png", "sprites/idle_2.png"], fps = 1.8 }
+wave = { frames = ["sprites/wave.png", "sprites/wave_2.png"], fps = 4.0 }
+walk = { frames = ["sprites/walk.png", "sprites/walk_2.png"], fps = 6.5 }
+run = { frames = ["sprites/run.png", "sprites/run_2.png"], fps = 9.5 }
+dance = { frames = ["sprites/dance_1.png", "sprites/dance_2.png", "sprites/jump.png", "sprites/wink.png"], fps = 5.0 }
+music_hype = { frames = ["sprites/music_hype.png", "sprites/music_hype_2.png"], fps = 6.0 }
+sleep = { frames = ["sprites/sleep.png", "sprites/sleep_2.png"], fps = 1.4 }
+
+# V1 does not speak: each Terminal log plays one of these mechanical / coin / parry calls.
+[voice]
+calls = [
+    # *PLING!* Marksman coin flip
+    [
+        { start_s = 0.00, dur_s = 0.06, freq_hz = 1975.5, freq_end_hz = 2637.0, gain = 0.28, wave = "crystal" },
+        { start_s = 0.04, dur_s = 0.34, freq_hz = 2637.0, gain = 0.30, wave = "bell" },
+        { start_s = 0.05, dur_s = 0.24, freq_hz = 3951.1, gain = 0.14, wave = "crystal" },
+    ],
+    # *CLANG-DING!* Feedbacker parry
+    [
+        { start_s = 0.00, dur_s = 0.08, freq_hz = 220.0, freq_end_hz = 95.0, gain = 0.48, wave = "soft_square" },
+        { start_s = 0.03, dur_s = 0.28, freq_hz = 1318.5, freq_end_hz = 1760.0, gain = 0.34, wave = "bell" },
+        { start_s = 0.06, dur_s = 0.22, freq_hz = 2637.0, gain = 0.20, wave = "crystal" },
+    ],
+    # Terminal boot data chirp (bip-bip-biiip)
+    [
+        { start_s = 0.00, dur_s = 0.05, freq_hz = 659.25, gain = 0.26, wave = "soft_square" },
+        { start_s = 0.06, dur_s = 0.05, freq_hz = 880.0, gain = 0.28, wave = "soft_square" },
+        { start_s = 0.12, dur_s = 0.14, freq_hz = 1318.5, gain = 0.30, wave = "soft_square" },
+    ],
+    # Railcannon charge zip (vwwiiip!)
+    [
+        { start_s = 0.00, dur_s = 0.28, freq_hz = 320.0, freq_end_hz = 1680.0, gain = 0.30, wave = "soft_square" },
+        { start_s = 0.10, dur_s = 0.22, freq_hz = 880.0, freq_end_hz = 2349.3, gain = 0.22, wave = "crystal" },
+    ],
+    # +STYLE rank-up triad
+    [
+        { start_s = 0.00, dur_s = 0.07, freq_hz = 587.33, gain = 0.28, wave = "soft_square" },
+        { start_s = 0.07, dur_s = 0.07, freq_hz = 880.0, gain = 0.30, wave = "soft_square" },
+        { start_s = 0.14, dur_s = 0.18, freq_hz = 1174.66, gain = 0.32, wave = "crystal" },
+    ],
+    # Dash / optic servo whir (fwsh-bip)
+    [
+        { start_s = 0.00, dur_s = 0.16, freq_hz = 540.0, freq_end_hz = 190.0, gain = 0.38, wave = "warm_pad" },
+        { start_s = 0.14, dur_s = 0.10, freq_hz = 1046.5, freq_end_hz = 1396.9, gain = 0.26, wave = "soft_square" },
+    ],
+]
+
+[theme]
+name = "Terminal del Infierno"
+is_dark = true
+motif = "sparkles"
+animated_background = true
+icon_style = "default"
+corner_radius = 6
+font = "theme/font.ttf"
+particle_colors = ["#FFD12E", "#E63946", "#38BDF8", "#FF9F1C", "#F8FAFC"]
+bg = "#0B0E17"
+surface = "#131928"
+hover = "#1D2840"
+border = "#2E5088"
+text = "#F2F6FF"
+text_muted = "#93A9CE"
+accent = "#FFD12E"
+accent_hover = "#E63946"
+accent_text = "#0B0E17"
+bubble_bg = "#121520"
+bubble_border = "#E63946"
+bubble_text = "#FFF7E0"
+
+[license]
+id = "community-fan-nc"
+name = "Fan Pack (No comercial)"
+holder = "Community Pack"
+allow_in_app = true
+allow_other_apps = false
+allow_derivatives = false
+allow_redistribution = true
+allow_commercial = false
+summary = "Pack comunitario fan-made inspirado en V1 de ULTRAKILL, con dibujos y sonidos sintetizados creados desde cero. No es un producto oficial de Arsi 'Hakita' Patala ni New Blood Interactive. Uso personal y no comercial dentro de Chibi Companion. Fuente Jersey 20 bajo licencia SIL OFL 1.1."
+
+[phrases]
+intro = [
+    "[TERMINAL] HUMANIDAD: EXTINTA. COMBUSTIBLE: SANGRE. ESCRITORIO: LLENO.",
+    "[V1 ONLINE] Calibrando óptica… alas de arsenal desplegadas. +STYLE READY.",
+    "*PLING* [Lanza una moneda Marksman] Objetivo: acompañarte en rango P."
+]
+outro = [
+    "[FIN DE NIVEL] TIEMPO: S | ESTILO: S | RANGO: P. Desconectando.",
+    "[STANDBY] Guardando armas en las alas. Nos vemos en el siguiente piso.",
+    "[TERMINAL] Sesión cerrada sin daño. *bip*"
+]
+wave = [
+    "*Bip-bip* [Saluda con el brazo Feedbacker] +FRIENDLY PARRY.",
+    "[ÓPTICA] Objetivo amistoso detectado. Nivel de estilo: aceptable.",
+    "*PLING* [Hace girar una moneda en el pulgar] Presente, máquina."
+]
+happy = [
+    "+ULTRARICOSHOT x4 // RANGO: ULTRAKILL!",
+    "[ESTILO: SSS] *chispas doradas en las alas* Eficiencia del 100 %.",
+    "+FISTFUL OF DOLLAR! [La óptica brilla en dorado máximo]"
+]
+wink = [
+    "*PLING* +RICOSHOT. Demasiado limpio.",
+    "[Feedbacker listo] Cualquier problema de hoy recibe +PARRY.",
+    "[TERMINAL] V2 nunca podría hacer esto con tanta clase."
+]
+dance = [
+    "[CYBER GRIND] Oleada superada. Ejecutando rutina de victoria.",
+    "*Bip-brrp!* [Malabares con cuatro monedas doradas al ritmo]",
+    "+GROOVE // +STYLE x3 // Alas en modo discoteca táctica."
+]
+pet = [
+    "[ALERTA] Contacto no hostil en chasis superior… +DISRESPECT (pero agradable).",
+    "*Zumbido de ventilador contento* [La óptica parpadea en amarillo cálido]",
+    "[REGISTRO] Temperatura de placa estabilizada. Puedes seguir."
+]
+drag = [
+    "[ADVERTENCIA] ¡Sujeción aérea no autorizada! +AIRSHOT INMINENTE.",
+    "*BEEP BEEP* [Patalea intentando enganchar el Whiplash al cursor]",
+    "[SISTEMA] No soy un dron de vigilancia… ¡bájame!"
+]
+wake = [
+    "[REINICIO] Saliendo de hibernación. Revisando niveles de combustible…",
+    "*Bip* [La óptica se enciende de golpe] ¿Ya empezó la siguiente oleada?"
+]
+peek_caught = [
+    "[SIGILO FALLIDO] Solo escaneaba el perímetro con la óptica.",
+    "*Click de obturador* +CAUGHT. No estaba buscando secretos en el mapa."
+]
+angry = [
+    "[KNUCKLEBLASTER EQUIPADO] Un clic más y activo onda expansiva.",
+    "+ENRAGED // [La óptica arde en rojo carmesí] ¡Prueba a hacerme parry!",
+    "[ALERTA] Gabriel me estresa menos que tus clics repetidos."
+]
+pout = [
+    "[ESTILO: D — DESTRUCTIVE] Sin interacción. El medidor de estilo cae…",
+    "*Bip grave* [Se cruza de brazos] Hasta las Terminales me prestan más atención.",
+    "[STANDBY PASIVO] Esperando acción. Mis monedas se aburren."
+]
+snack = [
+    "[RECARGA] Consumiendo oblea energética de rango P. +FUEL.",
+    "*Crunch metálico* [Mantiene las alas cargadas al 100 %]"
+]
+tea = [
+    "[COMBUSTIBLE] Sorbiendo lata de Fuel-Cola roja. +FULL HEAL.",
+    "*Slurp mecánico* [Refrigerante en niveles óptimos] Pausa táctica."
+]
+hard_land = [
+    "+GROUND SLAM! [Cráter en la barra de tareas] Aterrizaje calculado.",
+    "[IMPACTO] ¡Almacenamiento de salto mal medido! +SLAM STORAGE FAIL.",
+    "*CLANG!* [Chispas doradas] Chasis ligero, impacto pesado. No repitas eso."
+]
+ball_ready = [
+    "[FEEDBACKER LISTO] Lanza el proyectil. Lo devuelvo con +PARRY.",
+    "*PLING* Apunta aquí. Trataré la pelota como una bala de cañón S.R.S."
+]
+ball_throw = [
+    "+PROJECTILE BOOST! [Lanzamiento a velocidad sónica]",
+    "+CANNONBALLED! ¡Atrapa eso si puedes!"
+]
+ball_catch = [
+    "+PARRY! [Destello amarillo y devolución perfecta]",
+    "+CATCH // Tiempo de reacción: 0.04 s."
+]
+ball_win = [
+    "[RONDA COMPLETADA] Rango P en atrapadas. +ULTRAKILL!",
+    "*Bip victorioso* Mejores reflejos que V2 en el 4-4."
+]
+game_invite = [
+    "[TERMINAL] ¿Ronda rápida? Piedra, papel o Feedbacker.",
+    "*PLING* [Lanza una moneda al aire] Reto de Cyber Grind aceptado?"
+]
+game_accept = [
+    "[DUELO INICIADO] Que empiece la música de jefe.",
+    "[ARMAS LISTAS] Sin piedad. Solo estilo."
+]
+game_win = [
+    "[RANGO: P] +ULTRAKILL // Sin recibir daño.",
+    "+DISRESPECT! Otra victoria registrada en la Terminal."
+]
+game_lose = [
+    "[FALLO DE SISTEMA] NO QUIERO PERDER. NO QUIERO PERDER. *Reiniciando…*",
+    "[RANGO: B] Inaceptable. Exijo revancha inmediata por el rango P."
+]
+tag_chase = [
+    "[WHIPLASH ACTIVADO] ¡No puedes escapar del gancho verde!",
+    "+DASH-JUMP! Acortando distancia a velocidad terminal."
+]
+tag_run = [
+    "+SLAM STORAGE! ¡Demasiado lento para alcanzarme!",
+    "[SLIDE HOP] Deslizándome a velocidad supersónica. +UNTOUCHABLE."
+]
+dance_off = [
+    "[THE CYBER GRIND] ¡Supera este combo de estilo!",
+    "*PLING-PLING* [Pasos sincronizados con breakcore al 180 BPM]"
+]
+versus = [
+    "[BOSS FIGHT] ¡Dale al parry en el destello amarillo!",
+    "+MULTIKILL // Juntos sacamos rango P en P-2."
+]
+movie = [
+    "[MODO ESPECTADOR] Guardando revólver. Dame palomitas y silencio.",
+    "*Bip* [Óptica en modo cine] Ojalá salga un Earthmover gigante."
+]

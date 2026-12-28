@@ -25,9 +25,9 @@
 
 | | Para qué sirve | En el catálogo |
 | --- | --- | --- |
-| **[Personajes](characters)** | Cambian quién vive en tu escritorio, con sus propias poses, frases y tema. | Kiku, Bengala, DRX Akali (Elite), Endercito |
-| **[Temas](themes)** | Cambian los colores de la app, los menús y las burbujas. | Cozy Café, Cyberpunk Neon, Dracula Velvet, Matcha Garden, Midnight Starlight, Retro Terminal, Sakura Cream, Winter Frost |
-| **[Sonidos](sounds)** | Cambian la alarma del reloj y los avisos. | Anime Sparkle, Feria Nocturna, Lo-Fi Cozy, Music Box, Nature Zen, Retro Arcade, Sci-Fi HUD |
+| **[Personajes](characters)** | Cambian quién vive en tu escritorio, con sus propias poses, frases y tema. | Kiku, Bengala, DRX Akali (Elite), Endercito, V1 (ULTRAKILL) |
+| **[Temas](themes)** | Cambian los colores de la app, los menús y las burbujas. | Cozy Café, Cyberpunk Neon, Dracula Velvet, Matcha Garden, Midnight Starlight, Retro Terminal, Sakura Cream, Terminal del Infierno, Winter Frost |
+| **[Sonidos](sounds)** | Cambian la alarma del reloj y los avisos. | Anime Sparkle, Feria Nocturna, Lo-Fi Cozy, Music Box, Nature Zen, Retro Arcade, Sci-Fi HUD, Terminal Cyber Grind |
 | **[Plugins](plugins)** | Le enseñan a tu chibi a reaccionar a algo nuevo. | Más abajo |
 
 ## Instala una
@@ -119,7 +119,7 @@ El catálogo en sí es un archivo que lee la app: [`extensions.json`](https://gi
 Cada personaje tiene su licencia, en la sección `[license]` de su `character.toml`:
 
 - **Kiku** y **Bengala** solo se pueden usar dentro de apps oficiales de Vasitos.
-- **DRX Akali** y **Endercito** son personajes de fans, para uso personal y no comercial. No son productos oficiales de Riot Games, Mojang ni Microsoft.
+- **DRX Akali**, **Endercito** y **V1 (ULTRAKILL)** son personajes de fans, para uso personal y no comercial. No son productos oficiales de Riot Games, Mojang, Microsoft, Hakita ni New Blood Interactive.
 
 Creado y mantenido por **Vasitos** y **AagneyJLenis**.
 

@@ -1,9 +1,11 @@
 name = "DRX Akali (Elite)"
 author = "Community Pack"
-version = "1.1.2"
+version = "1.1.3"
+extension_group = "unofficial"
 description = "Chibi de DRX Akali (Chroma Elite Worlds 2022): asesina rebelde sin maestro con 26 sprites exclusivos, baile animado multiframe y aterrizaje ninja ante caídas altas."
 default_size = 195
 music_silent = true
+high_drop_threshold_px = 120.0
 
 [sprites]
 idle = "sprites/idle.png"
@@ -44,6 +46,11 @@ walk = { frames = ["sprites/walk.png", "sprites/run.png"], fps = 3.5 }
 [theme]
 name = "DRX Worlds Elite"
 is_dark = true
+motif = "sparkles"
+animated_background = true
+icon_style = "default"
+corner_radius = 12
+particle_colors = ["#38BDF8", "#7DD3FC", "#E0F2FE", "#1D4ED8"]
 bg = "#101726"
 surface = "#19243A"
 hover = "#243554"

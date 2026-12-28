@@ -1,0 +1,27 @@
+id = "ultrakill-terminal"
+name = "Terminal del Infierno"
+author = "Community Pack"
+version = "1.0.0"
+description = "Estética mecánica oscura inspirada en V1 y las Terminales de ULTRAKILL: chasis azul cobalto, acentos dorados de moneda Marksman y alertas carmesí."
+
+[theme]
+name = "Terminal del Infierno"
+is_dark = true
+motif = "sparkles"
+animated_background = true
+icon_style = "default"
+corner_radius = 6
+font = "font.ttf"
+particle_colors = ["#FFD12E", "#E63946", "#38BDF8", "#FF9F1C", "#F8FAFC"]
+bg = "#0B0E17"
+surface = "#131928"
+hover = "#1D2840"
+border = "#2E5088"
+text = "#F2F6FF"
+text_muted = "#93A9CE"
+accent = "#FFD12E"
+accent_hover = "#E63946"
+accent_text = "#0B0E17"
+bubble_bg = "#121520"
+bubble_border = "#E63946"
+bubble_text = "#FFF7E0"
